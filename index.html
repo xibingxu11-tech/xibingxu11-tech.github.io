@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Xibing Xu is a molecular microbiologist studying bacterial RNA, translation, toxin–antitoxin systems, protein homeostasis and antimicrobial resistance.">
   <meta name="theme-color" content="#071b21">
-  <meta property="og:title" content="Xibing Xu | Molecular Microbiology">
+  <meta property="og:title" content="Xibing Xu | The Molecular Logic of Bacterial Survival">
   <meta property="og:description" content="Research at the intersection of bacterial RNA, translation, stress adaptation and antimicrobial resistance.">
   <meta property="og:type" content="website">
-  <title>Xibing Xu | Molecular Microbiology</title>
+  <title>Xibing Xu | The Molecular Logic of Bacterial Survival</title>
   <style>
     :root {
       color-scheme: dark;
@@ -1292,21 +1292,51 @@ section{scroll-margin-top:60px}
   </nav>
 
   <main id="main">
-    <header class="wrap hero" id="top">
-      <div>
-        <span class="eyebrow">Molecular microbiologist · Madrid</span>
-        <h1>Xibing <i>Xu</i> <small>PhD</small></h1>
-        <p class="hero-lede">
-          I study how <strong>bacterial RNA, translation and protein homeostasis</strong> shape growth, stress adaptation and antimicrobial resistance—connecting molecular mechanism with pathogen biology.
-        </p>
-        <div class="actions">
-          <a class="button primary" href="#research">Explore my research</a>
-          <a class="button" href="mailto:xibing.xu11@gmail.com">Get in touch</a>
-          <a class="button" href="https://orcid.org/0000-0002-8055-8674" target="_blank" rel="noreferrer">ORCID ↗</a>
-        </div>
-      </div>
-
-      <div class="hero-art" role="group" aria-label="Animated canonical tRNA cloverleaf showing MenT3-driven 3-prime extension and SagAbiEii-driven UCC branching at the anticodon loop">
+    <style>
+#top{height:365svh;scroll-margin-top:68px}
+.cinema{position:sticky;top:68px;height:calc(100svh - 68px);min-height:530px;overflow:hidden;background:radial-gradient(ellipse 52% 72% at 75% 47%,#103650,#08162888 64%,transparent),#050e1d}
+.stage{display:grid;grid-template-columns:48% 52%;height:calc(100% - 88px);align-items:center}
+.story{position:relative;z-index:2;pointer-events:none}
+.story h1{font-size:min(6.1vw,10svh,91px);line-height:1.02;letter-spacing:-.05em;margin:24px 0}
+.story i{color:#8df2dc}
+.story p{max-width:min(43ch,95%);color:#c5d5e6;font-size:clamp(16px,1.3vw,20px);line-height:1.58;margin:0}
+.story .eyebrow{font-size:11px}
+.scene{position:relative;width:100%;height:100%;min-height:0}
+#life{position:absolute;width:136%;height:100%;left:-18%;top:0}
+.scene .hero-art{position:absolute;width:min(90%,57svh);top:50%;left:50%;transform:translate(-50%,-50%);display:none}
+.track{display:flex;align-items:center;gap:14px;height:76px;border-top:1px solid #9deafa33}
+.track button,.track a{color:#abc0d5;font:500 13px system-ui;cursor:pointer;background:none;border:none;padding:12px 0;text-decoration:none}
+.track button:not(.toggle){flex:1;text-align:left;position:relative}
+.track button span{font:11px monospace;margin-right:8px;color:#7190ac}
+.track button[aria-current=true],.track button:hover,.track a,.track button[aria-current=true] span{color:#88f5de}
+.track button[aria-current=true]:before{content:'';position:absolute;top:-17px;left:0;width:95%;height:2px;background:#88f5de;box-shadow:0 0 12px #61f5dc}
+.track .toggle{border:1px solid #8cecdf55;border-radius:50%;width:40px;height:40px;padding:0}
+.scene small{position:absolute;bottom:3%;right:2%;color:#96b3cb;font:10px monospace;letter-spacing:.1em}
+@media(min-width:950px){#research .focus-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:900px){.track button span{display:block}.track button[aria-current=true]:before{top:-10px}}
+@media(max-width:760px){
+.stage{grid-template-columns:1fr;grid-template-rows:auto 1fr;height:calc(100% - 62px);padding-top:4svh}
+.story h1{font-size:min(11vw,6.1svh);margin:14px 0}
+.story p{font-size:clamp(14px,1.9svh,17px);line-height:1.45}
+.story .eyebrow{font-size:9px}
+.scene .hero-art{width:min(88%,39svh);max-height:100%}
+.scene small{font-size:8px;bottom:1%}
+.track{height:60px;gap:5px}
+.track button b{display:none}.track button span{margin:0;text-align:center;font-size:13px}
+.track button[aria-current=true]:before{top:-11px}
+.track a{font-size:12px}.stage,.track{width:90%}
+.cinema{background:radial-gradient(ellipse at 55% 69%,#103650,transparent 58%),#050e1d}
+}
+@media(max-height:599px){#top{height:auto}.cinema{position:relative;top:0;height:610px}}
+@media(prefers-reduced-motion:reduce){#top{height:auto}}
+@media print{#top,.cinema,.stage{height:auto;min-height:0;display:block;position:static;background:white}.track,.scene{display:none}.story *{color:black!important}}
+</style>
+<header id="top"><div class="cinema">
+<div class="wrap stage"><div class="story">
+<div class="eyebrow">Xibing Xu, PhD · Molecular microbiologist</div>
+<h1>The Molecular<br>Logic of <i>Bacterial<br>Survival</i></h1>
+<p>I study how bacteria control the proteins they make, keep them functional and adapt to changing conditions.</p>
+</div><div class="scene"><canvas id="life" aria-label="Rotating bacterial cell with DNA and ribosomes"></canvas><div class="hero-art" role="group" aria-label="Animated canonical tRNA cloverleaf showing MenT3-driven 3-prime extension and SagAbiEii-driven UCC branching at the anticodon loop">
         <svg class="orbit" viewBox="0 0 520 560" aria-hidden="true" fill="none" stroke="currentColor">
 <circle cx="260" cy="267" r="217" opacity=".14"/>
 <circle cx="260" cy="267" r="239" opacity=".25" stroke-dasharray="1 9.01" stroke-width="5"/>
@@ -1316,8 +1346,7 @@ section{scroll-margin-top:60px}
 <g><circle cx="260" cy="267" r="190" opacity=".14" stroke-dasharray="2 7"/>
 <circle class="glint" cx="70" cy="267" r="3" fill="#b9acff"/>
 <circle cx="450" cy="267" r="2" fill="#fff"/></g></svg>
-<span class="figure-name"><b>01</b> / tRNA REMODELING</span>
-<button type="button" class="motion" aria-label="Pause animation">Ⅱ</button><svg class="trna-display" viewBox="0 0 520 560" aria-hidden="true">
+<svg class="trna-display" viewBox="0 0 520 560" aria-hidden="true">
           <defs>
             <linearGradient id="rna-gradient" x1="120" y1="90" x2="410" y2="410" gradientUnits="userSpaceOnUse">
               <stop offset="0" stop-color="#dfff38"/>
@@ -1465,9 +1494,10 @@ section{scroll-margin-top:60px}
           </g>
         </svg>
       </div>
-    </header>
-
-    <div class="metric-band" aria-label="Career highlights">
+    <small>01 / 06　 CELL · SCHEMATIC</small></div></div>
+<div class="wrap track" aria-label="Scenes"><button class="toggle" aria-label="Pause animation">❚❚</button><a href="#research">Research ↓</a></div>
+</div></header>
+<div class="metric-band" aria-label="Career highlights">
       <div class="wrap metrics">
         <div class="metric"><strong>14</strong><span>peer-reviewed articles</span></div>
         <div class="metric"><strong>7</strong><span>first or co-first authorships</span></div>
@@ -1479,34 +1509,15 @@ section{scroll-margin-top:60px}
     <section id="research">
       <div class="wrap">
         <div class="section-head reveal">
-          <h2>Research<br>focus</h2>
-          <p>My work follows a common question across different systems: how do bacteria reprogram translation and protein organization when growth becomes costly or dangerous?</p>
+          <h2>Research</h2>
+          <p>How do bacteria coordinate the production and fate of proteins when conditions change? I combine biochemistry, structural biology, cell-free reconstitution and sequencing to study this question across three scales.</p>
         </div>
 
         <div class="focus-grid">
-          <article class="focus-card reveal">
-            <span class="card-num">01 · RNA</span>
-            <h3>tRNA-targeting toxins</h3>
-            <p>Discovered how MenT-family nucleotidyltransferases extend tRNA acceptor ends, deplete chargeable serine tRNAs and reshape translation in <em>Mycobacterium tuberculosis</em>.</p>
-          </article>
-          <article class="focus-card reveal">
-            <span class="card-num">02 · REGULATION</span>
-            <h3>Phosphorylation as a toxin switch</h3>
-            <p>Revealed inducible toxin auto-phosphorylation and investigated the evolutionary diversification of AbiE-related toxin–antitoxin systems.</p>
-          </article>
-          <article class="focus-card reveal">
-            <span class="card-num">03 · RIBOSOME</span>
-            <h3>Precision attacks on translation</h3>
-            <p>Contributed to mechanistic studies of ribosome-directed toxins, including RNases that cleave the anti–Shine–Dalgarno region of 16S rRNA.</p>
-          </article>
-          <article class="focus-card reveal">
-            <span class="card-num">04 · AMR</span>
-            <h3>Membrane organization in MRSA</h3>
-            <p>Current work at CNB-CSIC examines FloA-dependent functional membrane microdomains, resistance-protein organization and membrane proteostasis.</p>
-          </article>
-        </div>
-      </div>
-    </section>
+<article class="focus-card reveal"><span class="card-num">01 / TRANSLATION</span><h3>Reading the message</h3><p>I study how bacteria control translation through tRNA remodeling and changes to the ribosome. My earlier work examined MenT enzymes that extend tRNA ends and RNases that cleave 16S rRNA.</p></article>
+<article class="focus-card reveal"><span class="card-num">02 / PROTEOSTASIS</span><h3>Keeping proteins functional</h3><p>At CNB-CSIC, I investigate how FloA and NfeD organize within bacterial membranes and how membrane organization contributes to protein quality control in <em>Staphylococcus aureus</em>.</p></article>
+<article class="focus-card reveal"><span class="card-num">03 / ADAPTATION</span><h3>Surviving change</h3><p>My work on toxin–antitoxin systems explored how phosphorylation regulates toxin activity. I now ask how changes in translation and protein quality control influence survival under stress, including antibiotic exposure.</p></article>
+</div></div></section>
 
     <section id="publications">
       <div class="wrap">
@@ -1737,221 +1748,6 @@ section{scroll-margin-top:60px}
   </footer>
 
   <script>
-    (() => {
-      const canvas = document.getElementById('trna-stage');
-      if (!canvas) return;
-
-      const ctx = canvas.getContext('2d', { alpha: true });
-      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      const points = [];
-      let width = 0;
-      let height = 0;
-      let dpr = 1;
-      let pointerX = 0;
-      let pointerY = 0;
-      let pointerTargetX = 0;
-      let pointerTargetY = 0;
-      let animationFrame = 0;
-
-      let randomState = 97131;
-      const random = () => {
-        randomState = (randomState * 16807) % 2147483647;
-        return (randomState - 1) / 2147483646;
-      };
-
-      const cubic = (a, b, c, d, t) => {
-        const mt = 1 - t;
-        return {
-          x: mt * mt * mt * a.x + 3 * mt * mt * t * b.x + 3 * mt * t * t * c.x + t * t * t * d.x,
-          y: mt * mt * mt * a.y + 3 * mt * mt * t * b.y + 3 * mt * t * t * c.y + t * t * t * d.y,
-          z: mt * mt * mt * a.z + 3 * mt * mt * t * b.z + 3 * mt * t * t * c.z + t * t * t * d.z
-        };
-      };
-
-      const arms = [
-        {
-          p0: { x: .36, y: -1.48, z: 0 },
-          p1: { x: .64, y: -.88, z: .12 },
-          p2: { x: .09, y: -.08, z: -.12 },
-          p3: { x: .18, y: .78, z: .02 },
-          steps: 42, thickness: .22, turns: 5.4
-        },
-        {
-          p0: { x: .23, y: -.26, z: 0 },
-          p1: { x: -.14, y: -.48, z: .18 },
-          p2: { x: -.72, y: -.49, z: -.16 },
-          p3: { x: -1.22, y: -.22, z: .05 },
-          steps: 35, thickness: .25, turns: 4.7
-        },
-        {
-          p0: { x: .14, y: .42, z: -.02 },
-          p1: { x: -.03, y: .72, z: -.18 },
-          p2: { x: -.46, y: 1.08, z: .2 },
-          p3: { x: -.82, y: 1.16, z: .02 },
-          steps: 31, thickness: .24, turns: 4.3
-        },
-        {
-          p0: { x: .14, y: .58, z: .02 },
-          p1: { x: .39, y: .78, z: .16 },
-          p2: { x: .64, y: .92, z: -.12 },
-          p3: { x: .78, y: 1.14, z: 0 },
-          steps: 22, thickness: .2, turns: 3.1
-        }
-      ];
-
-      const chooseTone = (armIndex, t, n) => {
-        if ((armIndex === 0 && t < .23) || (armIndex === 1 && t > .57)) {
-          if (n > .48) return 2;
-        }
-        if (armIndex === 2 && t > .66 && n > .8) return 3;
-        if (n > .83) return 1;
-        return 0;
-      };
-
-      arms.forEach((arm, armIndex) => {
-        for (let i = 0; i < arm.steps; i += 1) {
-          const t = i / (arm.steps - 1);
-          const center = cubic(arm.p0, arm.p1, arm.p2, arm.p3, t);
-          const phase = t * Math.PI * 2 * arm.turns + armIndex * 1.7;
-
-          for (let strand = 0; strand < 2; strand += 1) {
-            const angle = phase + strand * Math.PI;
-            const thickness = arm.thickness * (.8 + random() * .34);
-            const jitter = (random() - .5) * .045;
-            const toneNoise = random();
-            points.push({
-              x: center.x + Math.cos(angle) * thickness + jitter,
-              y: center.y + Math.sin(angle) * thickness * .34 + jitter,
-              z: center.z + Math.sin(angle) * thickness,
-              r: .092 + random() * .036,
-              tone: chooseTone(armIndex, t, toneNoise),
-              phase: random() * Math.PI * 2
-            });
-          }
-
-          for (let fill = 0; fill < 2; fill += 1) {
-            const angle = random() * Math.PI * 2;
-            const radius = arm.thickness * random() * .72;
-            const toneNoise = random();
-            points.push({
-              x: center.x + Math.cos(angle) * radius,
-              y: center.y + (random() - .5) * arm.thickness * .54,
-              z: center.z + Math.sin(angle) * radius,
-              r: .072 + random() * .05,
-              tone: chooseTone(armIndex, t, toneNoise),
-              phase: random() * Math.PI * 2
-            });
-          }
-        }
-      });
-
-      const makeSphere = (highlight, middle, shadow) => {
-        const sprite = document.createElement('canvas');
-        sprite.width = 96;
-        sprite.height = 96;
-        const spriteCtx = sprite.getContext('2d');
-        const gradient = spriteCtx.createRadialGradient(31, 25, 3, 48, 49, 44);
-        gradient.addColorStop(0, highlight);
-        gradient.addColorStop(.24, middle);
-        gradient.addColorStop(.78, shadow);
-        gradient.addColorStop(.96, 'rgba(7, 22, 25, .82)');
-        gradient.addColorStop(1, 'rgba(7, 22, 25, 0)');
-        spriteCtx.fillStyle = gradient;
-        spriteCtx.fillRect(0, 0, 96, 96);
-        return sprite;
-      };
-
-      const sprites = [
-        makeSphere('#c9dcd7', '#4b686a', '#173238'),
-        makeSphere('#d9f3e7', '#52977d', '#17463e'),
-        makeSphere('#f2f9a9', '#c2df38', '#465b16'),
-        makeSphere('#ffe4e7', '#ee6680', '#713044')
-      ];
-
-      const resize = () => {
-        const bounds = canvas.getBoundingClientRect();
-        dpr = Math.min(window.devicePixelRatio || 1, 2);
-        width = Math.max(1, bounds.width);
-        height = Math.max(1, bounds.height);
-        canvas.width = Math.round(width * dpr);
-        canvas.height = Math.round(height * dpr);
-        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      };
-
-      const rotate = (point, angleY, angleX) => {
-        const cosY = Math.cos(angleY);
-        const sinY = Math.sin(angleY);
-        const x1 = point.x * cosY - point.z * sinY;
-        const z1 = point.x * sinY + point.z * cosY;
-        const cosX = Math.cos(angleX);
-        const sinX = Math.sin(angleX);
-        return {
-          x: x1,
-          y: point.y * cosX - z1 * sinX,
-          z: point.y * sinX + z1 * cosX
-        };
-      };
-
-      const draw = (time = 0) => {
-        pointerX += (pointerTargetX - pointerX) * .035;
-        pointerY += (pointerTargetY - pointerY) * .035;
-
-        ctx.clearRect(0, 0, width, height);
-        const idleTurn = prefersReducedMotion ? 0 : Math.sin(time * .00022) * .12;
-        const angleY = .42 + idleTurn + pointerX * .15;
-        const angleX = -.09 + Math.sin(time * .00024) * .035 + pointerY * .11;
-        const scale = width * .26;
-        const bob = prefersReducedMotion ? 0 : Math.sin(time * .00062) * 5;
-
-        const projected = points.map((point) => {
-          const rotated = rotate(point, angleY, angleX);
-          const perspective = 4.6 / (4.6 - rotated.z);
-          return {
-            x: width * .55 + rotated.x * scale * perspective,
-            y: height * .485 + rotated.y * scale * perspective + bob,
-            z: rotated.z,
-            r: point.r * scale * perspective,
-            tone: point.tone,
-            shimmer: 1 + Math.sin(time * .0012 + point.phase) * .025
-          };
-        }).sort((a, b) => a.z - b.z);
-
-        projected.forEach((point) => {
-          const size = point.r * 1.72 * point.shimmer;
-          const depthAlpha = Math.max(.68, Math.min(1, .84 + point.z * .12));
-          ctx.globalAlpha = depthAlpha;
-          ctx.drawImage(sprites[point.tone], point.x - size, point.y - size, size * 2, size * 2);
-        });
-        ctx.globalAlpha = 1;
-
-        if (!prefersReducedMotion && !document.hidden) {
-          animationFrame = requestAnimationFrame(draw);
-        }
-      };
-
-      const art = canvas.closest('.hero-art');
-      art.addEventListener('pointermove', (event) => {
-        const bounds = art.getBoundingClientRect();
-        pointerTargetX = ((event.clientX - bounds.left) / bounds.width - .5) * 2;
-        pointerTargetY = ((event.clientY - bounds.top) / bounds.height - .5) * 2;
-      });
-      art.addEventListener('pointerleave', () => {
-        pointerTargetX = 0;
-        pointerTargetY = 0;
-      });
-
-      resize();
-      draw();
-      window.addEventListener('resize', () => {
-        resize();
-        if (prefersReducedMotion) draw();
-      });
-      document.addEventListener('visibilitychange', () => {
-        cancelAnimationFrame(animationFrame);
-        if (!document.hidden && !prefersReducedMotion) animationFrame = requestAnimationFrame(draw);
-      });
-    })();
-
     const reveals = document.querySelectorAll('.reveal');
     if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
       const observer = new IntersectionObserver((entries) => {
@@ -1997,17 +1793,160 @@ section{scroll-margin-top:60px}
     }
   </script>
 <script>
-const motionButton=document.querySelector('.motion');
-motionButton.onclick=()=>{
- const paused=motionButton.parentElement.classList.toggle('paused');
- motionButton.textContent=paused?'▶':'Ⅱ';
- motionButton.setAttribute('aria-label',paused?'Play animation':'Pause animation');
-};
+(()=>{
+const $=q=>document.querySelector(q), root=$('#top'), c=$('#life'), ctx=c.getContext('2d'), art=$('.scene .hero-art'), toggle=$('.toggle'), reduce=matchMedia('(prefers-reduced-motion: reduce)');
+const scenes=[
+['Cell',$('.story h1').innerHTML,$('.story p').textContent,c.ariaLabel],
+['Translation','Reading the<br><i>message</i>','A ribosome moves along an mRNA strand. Each incoming tRNA delivers an amino acid to the growing protein chain.','Two ribosomal subunits surround blue mRNA as teal tRNAs deliver a gold peptide chain'],
+['RNA','Rewriting<br><i>translation</i>','What happens when the translator itself changes? MenT extends the acceptor end of tRNA, while AbiEii adds a branch near the anticodon.','tRNA remodeling'],
+['Folding','A chain takes<br><i>shape</i>','As a new protein emerges from the ribosome, parts of the chain can already begin to fold. How does the cell guide that process?','Gold peptide folds beside a ribosome'],
+['Membrane','Keeping proteins<br><i>functional</i>','The membrane is a crowded environment. I study how FloA and NfeD assemble there and how this organization relates to protein quality control.','Protein assemblies in a moving lipid bilayer'],
+['Survival','Surviving<br><i>change</i>','When conditions change, which proteins should a bacterium make, protect or remove? I ask how these decisions shape survival under stress.','A group of cells in a changing environment']
+];
+let n=-1,t=0,last=0,start=0,paused=reduce.matches,view=true,mx=0,my=0,px=0,py=0,w,h;
+const buttons=scenes.map(([name],i)=>{
+ const b=document.createElement('button');b.innerHTML='<span>0'+(i+1)+'</span><b>'+name+'</b>';b.ariaLabel=name;
+ b.onclick=()=>{if(span()>0)scrollTo({top:scrollY+root.getBoundingClientRect().top-68+span()*i/5,behavior:'instant'});select(i)};
+ toggle.before(b);return b
+});
+function span(){return root.offsetHeight-$('.cinema').offsetHeight}
+function select(i){
+ if(n===i)return;
+ n=i;start=t;
+ const [name,title,copy,desc]=scenes[i];
+ $('.story h1').innerHTML=title;$('.story p').textContent=copy;
+ $('.scene small').textContent='0'+(i+1)+' / 06　 '+name.toUpperCase()+' · SCHEMATIC';
+ buttons.forEach((b,j)=>b.setAttribute('aria-current',j===i));
+ art.style.display=i===2?'block':'none';c.ariaLabel=desc;
+ if(!paused){for(const el of [$('.story'),$('.scene')])el.animate([{opacity:.25,transform:'translateY(9px)'},{opacity:1,transform:'none'}],{duration:480,easing:'ease-out'})}
+ draw()
+}
+function scrollScene(){
+ if(span()>0)select(Math.min(5,Math.max(0,Math.round((68-root.getBoundingClientRect().top)/span()*5))));
+ else if(n<0)select(0)
+}
+function playback(){
+ toggle.textContent=paused?'▶':'❚❚';toggle.ariaLabel=paused?'Play animation':'Pause animation';
+ art.classList.toggle('paused',paused);toggle.hidden=reduce.matches
+}
+toggle.onclick=()=>{paused=!paused;playback()};
+reduce.onchange=()=>{paused=reduce.matches;playback();scrollScene()};
+const {cos,sin,PI}=Math, tau=2*PI;
+let seed=891;
+function rnd(){return (seed=seed*16807%2147483647)/2147483647}
+const colors=['#68eddf','#498dff','#ffbf63','#b897ff','#d7ffff','#258cae'];
+const sprites=colors.map(color=>{
+ const a=document.createElement('canvas');a.width=a.height=64;
+ const g=a.getContext('2d'),f=g.createRadialGradient(22,17,0,32,32,32);
+ [ [0,'#ffffff'],[.24,color],[.8,color+'99'],[.96,'#122440'],[1,color] ].forEach(([p,v])=>f.addColorStop(p,v));
+ g.fillStyle='#061933';g.arc(32,32,32,0,tau);g.fill();g.fillStyle=f;g.fill();return a
+});
+const shell=[],dust=[],cloud=[];
+for(let i=0;i<8000;i++){
+ let x=rnd()*3.24-1.62,a=rnd()*tau,r=Math.sqrt(Math.max(0,.68**2-Math.max(0,Math.abs(x)-.94)**2));
+ shell.push([x,r*cos(a),r*sin(a),.002+rnd()**4*.009])
+}
+for(let i=0;i<350;i++){
+ let a=rnd()*tau,z=rnd()*2-1,r=Math.sqrt(1-z*z);
+ cloud.push([cos(a)*r,sin(a)*r,z,.065+rnd()*.085]);
+ dust.push([rnd(),rnd(),rnd()])
+}
+function draw(){
+ if(!w||n<0)return;
+ ctx.clearRect(0,0,w,h);ctx.save();ctx.translate(w/2,h/2);
+ let scale=(paused?1:1-.09*Math.exp(-3*(t-start)))*Math.min(w/(n===4?5.3:4.15),h/3.6),points=[];
+ ctx.scale(scale,scale);
+ for(const [x,y,z] of dust){
+ ctx.globalAlpha=.12+.34*z;ctx.fillStyle=colors[z>.9?2:0];
+ ctx.fillRect(((x+t*.004*z)%1-.5)*w/scale+px*z,(y-.5)*h/scale+.09*sin(t*.4+11*x),.012*z,.012*z)
+ }
+ let yaw=.35*sin(t*.37)+px, tilt=-.48+.09*sin(t*.46)+py,spin=t*.23;
+ const Y=cos(yaw),S=sin(yaw),C=cos(tilt),D=sin(tilt),A=cos(spin),B=sin(spin);
+ function bead(x,y,z,r,col,alpha=1,flat=false){
+ const k=5/(5-z);
+ points.push([x*k,y*k,z,r*k,col,alpha,flat])
+ }
+ function cell(u,v,size,opacity,count){
+ function put(x,y,z,r,col,alpha,flat){
+ let b=y*A-z*B,d=z*A+y*B,a=x*Y-d*S;
+ bead(u+size*(a*C-b*D),v+size*(a*D+b*C),size*(x*S+d*Y),size*r,col,opacity*alpha,flat)
+ }
+ for(let i=0;i<count;i++){
+ let [x,y,z,r]=shell[i],edge=Math.exp(-Math.abs(z*A+y*B)*7);
+ put(x,y,z,r*(1+edge),x<-.65?1:0,.16+.69*edge,true)
+ }
+ for(let j=0;j<2;j++)for(let i=0;i<520;i++){
+ let q=i*tau/520,a=q*11+t*.32,b=q*46+j*PI;
+ put(1.13*cos(q)+.13*sin(a),.23*sin(q)+.16*cos(a)+.045*sin(b),.23*sin(a)+.045*cos(b),.013,j?3:2,.91,true)
+ }
+ for(let i=0;i<115;i++){
+ let [x,y,z]=cloud[i];put(1.29*x,.47*y,.47*z,.025+.012*sin(i),i%4?0:2,.86)
+ }
+ }
+ function lobe(x,y,z,sx,sy,sz,col){
+ for(let i=0;i<170;i++){
+ let [a,b,d,r]=cloud[i],q=.16*sin(t*.63)+px;
+ bead(x+sx*(a*cos(q)-d*sin(q)),y+sy*b,z+sz*(d*cos(q)+a*sin(q)),r*1.1,i%7?col:5)
+ }
+ }
+ if(n===0)cell(0,0,.91+.028*sin(t*.55),1,8000);
+ if(n===5){cell(-1.23,-.88,.43,.48,1700);cell(1.15,.88,.48,.56,1800);cell(0,0,.81,1,5600)}
+ if(n===1||n===3){
+ const f=n===3?1:0,x=-.9*f,y=.47*f;
+ for(let i=0;i<100;i++){
+ let a=(i-t*3%1)*.042-2;
+ bead(a+x,y+.31+.12*sin(4*a),.03*cos(a*3),.038,1,Math.min(1,(100-i)/10,i/10))
+ }
+ lobe(x,y-.16,-.25,.84,.52,.35,3);lobe(x,y+.62,-.11,.66,.29,.33,1);
+ for(let j=0;j<3;j++){
+ let p=(j+t*.62)%3;
+ for(let i=0;i<26;i++)bead(x+(.98-p*.57)+Math.max(0,i-17)*.027,y+.28-i*.034,.29+.04*sin(i),.031,0,Math.min(1,p,3-p))
+ }
+ for(let i=0;i<88;i++){
+ let a=i/88,b=.5+.5*sin(t*.86),q=a*29+t*.55;
+ bead(x+.19*sin(q)+a*(f?2.12:.45),y-.41-a*(f?.94:1.04)+f*b*.38*cos(q*.57),.22+.2*cos(q),.052,2)
+ }
+ }
+ if(n===4){
+ for(let j=-5;j<=5;j++)for(let i=-14;i<=14;i++)for(let d of [-1,1]){
+ let x=i*.14,z=j*.13,y=.26+d*.3+.09*sin(x*3+t+z)+z*.26;
+ bead(x,y,z,.066,0,.84);
+ for(let k=1;k<=5;k++)bead(x+.02*sin(k+t+x),y-d*k*.05,z,.026,5,.62)
+ }
+ for(let i=0;i<9;i++){
+ let a=i*tau/9+t*.24,r=.51+.09*sin(t*.74);
+ for(let j=0;j<24;j++)bead(r*cos(a)+.05*sin(j),.59-j*.05,r*sin(a)+.05*cos(j),.079,i%3?3:2)
+ }
+ lobe(0,-.7,0,.69,.34,.47,3)
+ }
+ points.sort((a,b)=>a[2]-b[2]);
+ for(const [x,y,z,r,col,alpha,flat] of points){
+ ctx.globalAlpha=alpha*(n===4?Math.max(0,Math.min(1,(1.98-Math.abs(x))*2)):1);
+ if(flat){ctx.fillStyle=colors[col];ctx.beginPath();ctx.arc(x,y,r,0,tau);ctx.fill()}
+ else ctx.drawImage(sprites[col],x-r,y-r,2*r,2*r)
+ }
+ ctx.restore()
+}
+function resize(){
+ let d=Math.min(devicePixelRatio,1.7);w=c.width=c.clientWidth*d;h=c.height=c.clientHeight*d;scrollScene();draw()
+}
+function frame(now){
+ if(view&&!paused&&now-last>39){
+ t+=Math.min(.08,(now-last)/1000);last=now;px+=(mx-px)*.09;py+=(my-py)*.09;draw()
+ }
+ requestAnimationFrame(frame)
+}
+new IntersectionObserver(([e])=>{view=e.isIntersecting;art.classList.toggle('paused',paused||!view)}).observe($('.cinema'));
+root.onpointermove=e=>{mx=(e.clientX/innerWidth-.5)*.57;my=(e.clientY/innerHeight-.5)*.34};
+addEventListener('scroll',scrollScene,{passive:true});addEventListener('resize',resize);
+playback();resize();requestAnimationFrame(frame)
+})();
+
 const navItems=[...document.querySelectorAll('.nav-links a')];
 const sectionWatch=new IntersectionObserver(entries=>{
  for(const entry of entries) if(entry.isIntersecting)
  navItems.forEach(a=>a.classList.toggle('active',a.hash==='#'+entry.target.id));
 },{rootMargin:'-18% 0px -65% 0px'});
-document.querySelectorAll('section,header.hero').forEach(el=>sectionWatch.observe(el));
+document.querySelectorAll('section,header#top').forEach(el=>sectionWatch.observe(el));
 </script></body>
 </html>
