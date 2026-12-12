@@ -1384,7 +1384,7 @@ section{scroll-margin-top:60px}
 <div class="intro"><h1>The Molecular<br>Logic of <i>Bacterial<br>Survival</i></h1>
 <p>I study how bacteria control the proteins they make, keep them functional and adapt to changing conditions.</p></div><div class="plate" hidden></div>
 </div><div class="scene"><canvas id="life" aria-label="A continuous journey inside a bacterium, from translation to membrane protein quality control"></canvas><span class="bond" hidden></span><small>Bacterial cell · schematic</small></div></div>
-<div class="wrap track" aria-label="Animation playback"><button class="toggle" aria-label="Pause animation">❚❚</button><label for="seek">PDB STRUCTURES · ANIMATED MODEL</label><input id="seek" aria-label="Animation timeline" type="range" min="0" max="6800" value="0"><time>0:00 / 1:08</time><a href="#research">Research ↓</a></div>
+<div class="wrap track" aria-label="Animation playback"><button class="toggle" aria-label="Pause animation">❚❚</button><label for="seek">PDB STRUCTURES · ANIMATED MODEL</label><input id="seek" aria-label="Animation timeline" type="range" min="0" max="5800" value="0"><time>0:00 / 0:58</time><a href="#research">Research ↓</a></div>
 </div></header>
 <aside class="wrap evidence" aria-label="Scientific notes">
 <div><h2>Reading the animation</h2><p>Independent experiments share one visual setting. The animation does not imply a sequence of reactions in one cell. Shapes, motions and timing are illustrative.</p></div>
@@ -2022,8 +2022,8 @@ function camera(t){
 document.querySelectorAll('[data-at]').forEach(button=>button.onclick=()=>{t=Number(button.dataset.at);paused=false;last=performance.now();controls();document.querySelector('#top').scrollIntoView({behavior:'instant'});resize()});
 let t=0,last=0,visible=true,paused=motion.matches,drag=false;
 // Stretch the two close-ups without changing the existing camera spline.
-function seconds(v){return v+Math.min(4,Math.max(0,v-21))+Math.min(6,Math.max(0,v-28))}
-function sceneTime(v){return v-Math.min(4,Math.max(0,(v-21)/2))-Math.min(6,Math.max(0,(v-32)/2))}
+function seconds(v){if(v>38)return 48+(v-38)/2;return v+Math.min(4,Math.max(0,v-21))+Math.min(6,Math.max(0,v-28))}
+function sceneTime(v){if(v>48)return 38+2*(v-48);return v-Math.min(4,Math.max(0,(v-21)/2))-Math.min(6,Math.max(0,(v-32)/2))}
 function render(){
  let [x,y,d,a,b,z]=camera(t),w=canvas.width,h=canvas.height,phase=t*tau/58;
  if(gl){
@@ -2079,7 +2079,7 @@ function render(){
  marker.dataset.label=key==='cut31'?'HigB1':key==='cut1533'?'RelE1':'RelS';
  marker.style.color=key==='cut1536'?'#86ffeb':'#ffe49e'
  }
- const sec=seconds(t);bar.value=Math.round(sec*100);$('.track time').textContent=Math.floor(sec/60)+':'+String(Math.floor(sec%60)).padStart(2,'0')+' / 1:08';
+ const sec=seconds(t);bar.value=Math.round(sec*100);$('.track time').textContent=Math.floor(sec/60)+':'+String(Math.floor(sec%60)).padStart(2,'0')+' / 0:58';
  const [until,name,detail,color]=[
  [7,'Bacterial cell','A journey from RNA to proteins','#86dfd3'],
  [11.4,'Translation','7NBU · 70S cutaway','#a2c6ec'],
@@ -2120,7 +2120,7 @@ motion.onchange=()=>{paused=motion.matches;controls()};
 new IntersectionObserver(([e])=>visible=e.isIntersecting).observe(canvas);
 function frame(now){
  if(!visible||paused||drag||document.hidden)last=now;
- else if(now-last>32){t=sceneTime((seconds(t)+Math.min(.5,(now-last)/1000))%68);last=now;render()}
+ else if(now-last>32){t=sceneTime((seconds(t)+Math.min(.5,(now-last)/1000))%58);last=now;render()}
  requestAnimationFrame(frame)
 }
 canvas.onwebglcontextlost=e=>e.preventDefault();canvas.onwebglcontextrestored=()=>{init();render()};
