@@ -1709,39 +1709,62 @@ for(let i=-650;i<=650;i++){
  point(x,y,z,.03,6,x>.468?11:10);
  if((i-48)%8===0)point(x,y+.044,z,.03,13,x>.468?11:10)
 }
-for(let j=0;j<3;j++)for(let i=0;i<180;i++){
- let u=i/179,q=u*26,x=(j-1)*.52+.08*cos(q)+.42*Math.max(0,u-.55)*2,y=-.09+Math.min(u,.55)*1.24+.07*sin(q),z=.55+.085*sin(q);
- point(x,y,z,.045,11,3+j);
- point(x-.13*cos(q),y-.12*sin(q),z-.11*sin(q),.036,0,3+j)
+// Shared folded tRNA scaffold, with a loop at one end and a single-stranded CCA at the other.
+function folded(X,Y,Z,scale,id,site){
+ const atom=(x,y,z,r,c,k=id)=>point(X+x*scale,Y+y*scale,Z+z*scale,r*scale,c,k);
+ function line(a,b,r,c,k=id){
+ const count=Math.ceil(Math.hypot(...a.map((v,i)=>v-b[i]))/.008);
+ for(let i=0;i<=count;i++)atom(...a.map((v,j)=>v+(b[j]-v)*i/count),r,c,k)
+ }
+ function stem(base,axis,side,len,turn){
+ for(let i=0;i<=150;i++){
+ let u=i/150,q=turn*u;
+ let pair=[-1,1].map(m=>base.map((v,j)=>v+axis[j]*len*u+m*.078*(side[j]*cos(q)+(j===2?sin(q):0))));
+ pair.forEach((v,j)=>atom(...v,.027,j?11:0));
+ if(i%12===0)line(...pair,.012,8)
+ }
+ }
+ stem([-.32,-.264,0],[0,1,0],[1,0,0],.59,tau);
+ stem([-.32,.326,0],[1,0,0],[0,1,0],.54,tau);
+ for(let i=0;i<=100;i++){
+ let q=PI*i/100;
+ atom(-.32+.078*cos(q),-.264-.114*sin(q),.028*sin(2*q),.026,11);
+ atom(-.32-.078*cos(q),.326+.078*sin(q),.046*sin(2*q),.031,0);
+ atom(-.32+.078*cos(q),.326-.078*sin(q),-.046*sin(2*q),.031,11)
+ }
+ for(let i=0;i<=80;i++){
+ let q=tau*i/80;
+ atom(-.195+.098*cos(q),.195+.073*sin(q),.065+.055*sin(q),.026,0)
+ }
+ let tail=[.22,.404,0];
+ for(let i=1;i<=3;i++){
+ let next=[.22+i*.064,.404-.015*i,.02*sin(i*PI/3)];
+ line(tail,next,.017,0);atom(...next,.032,8);tail=next
+ }
+ if(!site)return;
+ const branch=site==='loop';
+ let anchor=branch?[-.32,-.378,0]:tail;
+ for(let j=0;j<3;j++){
+ let next=[anchor[0]+(branch?.078:.073),anchor[1]+(branch?-.051:.03),0];
+ let k=(branch?24:20)+j;
+ line(anchor,next,.014,4,k);atom(...next,.036,12,k);anchor=next
+ }
+ // A schematic enzyme cleft around the reacting end.
+ for(let j=0;j<10;j++){
+ let a=-.28+j*.36;
+ let x=(branch?-.21:.53)+.22*cos(a),y=(branch?-.442:.424)+(branch?-1:1)*.143*sin(a);
+ cluster(X+x,Y+y,Z-.072,.09,.078,.084,50,j%3?2:9,.034,branch?33:32)
+ }
 }
+for(let j=0;j<3;j++)folded((j-1)*.52+.22,.19,.55,.72,3+j,null);
+folded(1.86,.94,.73,1,14,'end');
+folded(3.21,.94,.73,1,15,'loop');
 // Exposed RNA and separate tRNA substrates. Geometry is illustrative.
 for(let i=0;i<320;i++){
  let u=i/319,q=u*8;
  point(.32+1.25*u,-.64+.115*sin(q),.42+.18*sin(u*PI),.033,10,i>186?13:12);
  if((i-180)%12===0)point(.32+1.25*u,-.69+.115*sin(q),.42+.18*sin(u*PI),.026,10,i>186?13:12)
 }
-function trna(X,Y,branch){
- let path=[[ -.05,.43],[-.05,.08],[-.25,.13]];
- for(let j=0;j<=32;j++){let q=.56+5.25*j/32;path.push([-.34+.112*cos(q),.071+.112*sin(q)])}
- path.push([-.044,-.016],[-.044,-.21]);
- for(let j=0;j<=32;j++){let q=2.04+5.34*j/32;path.push([.103*cos(q),-.3+.103*sin(q)])}
- path.push([.044,-.016],[.24,-.16]);
- for(let j=0;j<=16;j++){let q=-2.2+4.4*j/16;path.push([.27+.057*cos(q),-.127+.055*sin(q)])}
- path.push([.133,.004],[.246,.02]);
- for(let j=0;j<=32;j++){let q=3.63+5.24*j/32;path.push([.34+.112*cos(q),.071+.112*sin(q)])}
- path.push([.05,.08],[.05,.43],[.099,.47],[.16,.49],[.221,.5]);
- for(let j=1;j<path.length;j++){
- let [x,y]=path[j-1],[u,v]=path[j],m=Math.ceil(Math.hypot(u-x,v-y)/.009);
- for(let i=0;i<m;i++){let a=x+(u-x)*i/m,b=y+(v-y)*i/m;
- point(X+a,Y+b,.73+.036*sin(10*a+9*b),.023,11,14)}
- }
- for(let j=0;j<10;j++)for(let i=-5;i<=5;i++)point(X+i*.009,Y+(j<6?.11+j*.055:-.05-(j-6)*.04),.73,.008,7,14);
- for(let j=0;j<3;j++){
- let x=branch?.02+j*.084:.221+j*.077,y=branch?-.4-j*.048:.5+j*.042;
- for(let i=1;i<=9;i++)point(X+x+i*.009,Y+y+(branch?-.0053:.0047)*i,.73,i===9?.038:.015,i===9?12:4,(branch?24:20)+j)
- }
-}
-trna(1.86,.94,false);trna(3.21,.94,true);
 // Enzyme silhouettes flank each cleavage site and withdraw with the released piece.
 for(let id of [30,31]){
  let X=id===30?.468:1.05,Y=id===30?-.014:-.755,Z=id===30?.42:.59;
@@ -1816,6 +1839,14 @@ function init(){
  if(k==10.)p.y+=.08*mc*smoothstep(.1,.468,p.x);
  if(k==13.)p.xy+=vec2(.32,-.21)*rc;
  float grow=1.;
+ if(k==14.)p.xy-=vec2(.65,.39)*(1.-smoothstep(8.7,12.4,clock));
+ if(k==15.)p.xy+=vec2(.42,.27)*(1.-smoothstep(14.5,17.4,clock));
+ if(k==32.||k==33.){
+ float local=clock-(k==32.?14.05:19.1);
+ float dock=smoothstep(-2.2,-1.,local)*(1.-smoothstep(1.,1.94,local));
+ p.xy+=vec2(.21,k==32.?.31:-.31)*(1.-dock);
+ grow=smoothstep(0.,.64,dock);
+ }
  if(k>=20.&&k<30.){
  float at=k<24.?13.1+(k-20.)*.69:18.2+(k-24.)*.69;
  grow=smoothstep(at,at+.55,clock)*(1.-smoothstep(46.,55.,clock));
@@ -1839,13 +1870,14 @@ function init(){
  gl_Position=vec4(p.xy*2.*focal/size,depth-.15,depth);
  float fade=smoothstep(.2,.52,depth/d)*grow;
  if(k==10.||k==11.)fade*=1.-smoothstep(26.,28.5,clock)*(1.-smoothstep(38.,44.,clock));
+ if(k>=3.&&k<=5.)fade*=1.-smoothstep(10.,12.5,clock)*(1.-smoothstep(21.,23.,clock));
  float flash=0.;
  if(k==10.||k==11.)flash=(1.-smoothstep(.0,.13,abs(pos.x-.468)))*(1.-smoothstep(.0,.7,abs(clock-23.55)));
  if(k==12.||k==13.)flash=(1.-smoothstep(.0,.11,abs(pos.x-1.05)))*(1.-smoothstep(.0,.7,abs(clock-30.15)));
- if(k==14.||(k>=20.&&k<30.))fade*=1.-smoothstep(20.,22.5,clock);
+ if(k==14.||k==15.||(k>=20.&&k<30.))fade*=1.-smoothstep(20.,22.5,clock);
  if(k<10.&&k!=1.)fade*=1.-.69*smoothstep(10.,12.,clock)*(1.-smoothstep(33.,36.,clock));
  
- if(k==12.||k==13.||k==14.||k>=20.)blur=0.;
+ if(k==12.||k==13.||k==14.||k==15.||k>=20.)blur=0.;
  float radius=pos.w*focal/max(depth,.1);
  blur=smoothstep(.13,.74,abs(p.z)/d);
  if(k==1.){
@@ -1878,8 +1910,8 @@ function init(){
 if(gl)init();
 const path=[
  [0,0,0,50,-.37,.03,.38],[4,0,.4,39,-.13,.09,.26],[9,0,.15,9,.23,.05,.06],
- [10.5,.36,.25,4.6,.15,0,-.07],[12.5,1.88,1.05,2.75,0,0,.04],[15.4,1.95,1.05,2.74,.025,0,-.04],
- [17.6,3.21,.86,2.78,0,0,0],[20.1,3.21,.86,2.78,-.035,0,.025],
+ [10.5,.36,.25,4.6,.15,0,-.07],[12.5,1.97,1.03,2.92,-.13,0,.035],[15.4,2.02,1.04,2.91,.08,0,-.04],
+ [17.6,3.19,.84,2.97,.1,0,0],[20.1,3.15,.82,2.95,-.08,0,.025],
  [22.8,.48,-.06,2.81,.06,0,.08],[26.4,.53,-.13,2.78,-.08,.04,-.04],
  [28.6,1.05,-.54,2.58,.04,0,0],[32.8,1.18,-.63,2.57,-.09,.03,.05],
  [35,.1,.07,4.35,.18,.03,-.12],[38,.51,1.93,3.9,-.47,.16,-.32],[41,.91,4.62,3.24,.15,-.06,-.4],
@@ -1912,7 +1944,8 @@ function render(){
  for(let i=0;i<vertices.length;i+=24){
  let u=vertices[i]-x,v=vertices[i+1]-y,q=vertices[i+2],k=vertices[i+7],depth=d-q*cos(a)-u*sin(a);
  if(depth<d*.45||k===1&&d<14)continue;
- if(k>=30){let dt=Math.abs(t-(k===30?23.5:30.1));if(dt>1.55)continue;u+=.19*dt;v+=.27*dt}
+ if(k>=32&&Math.abs(t-(k===32?14.05:19.1))>1.3)continue;
+ if(k===30||k===31){let dt=Math.abs(t-(k===30?23.5:30.1));if(dt>1.55)continue;u+=.19*dt;v+=.27*dt}
  if(k<30&&(k>=20&&t<(k<24?13.1+(k-20)*.69:18.2+(k-24)*.69)||k>=14&&t>22))continue;
  let move=Math.min(1,Math.max(0,(t-(k===11?23.4:30))/2.5))*Math.min(1,Math.max(0,(54-t)/10));
  if(k===11||k===13){u+=.34*move;v-=.2*move}
@@ -1925,8 +1958,8 @@ function render(){
  const [until,name,detail,color]=[
  [7,'Bacterial cell','A journey from RNA to proteins','#86dfd3'],
  [11.4,'Translation','The ribosome reads messenger RNA','#a2c6ec'],
- [16.4,'MenT3 · 3′ extension','Gold · added cytidines','#63edce'],
- [21.4,'SagAbiEii · model','Gold · internal branch','#63edce'],
+ [16.4,'MenT3 · 3′ extension','3′ CCA end · gold extension','#63edce'],
+ [21.4,'SagAbiEii · model','Anticodon loop · gold branch','#63edce'],
  [27.5,'mRNA cleavage','Coral · codon positions 2 and 3','#ff927d'],
  [34,'16S rRNA cleavage','RelE1 · upstream of the anti-SD core','#eab2ff'],
  [37,'Translation machinery','Independent mechanisms · schematic','#a2c6ec'],
