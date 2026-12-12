@@ -1215,7 +1215,62 @@
       a { text-decoration: none; }
     }
   </style>
-</head>
+<style>
+@media screen {
+:root{--ink:#071021;--paper:#f6f7ff;--mint:#86eddc;--muted:#a9bace;--line:#acccff26}
+body{background:radial-gradient(ellipse 52vw 640px at 76% 380px,#143e505c,transparent),linear-gradient(145deg,#070e1c,#0b172b 700px,#080f1c 1550px)}
+nav{background:#070e1cdb}
+.nav-links a{position:relative}
+.nav-links a:after{content:'';position:absolute;inset:auto 0 -7px;height:1px;background:var(--mint);transform:scaleX(0);transition:.3s}
+.nav-links a:is(:hover,.active):after{transform:scaleX(1)}
+.monogram-mark{background:#92ffed0a;border-color:#86eddc66}
+.hero{grid-template-columns:1fr 1fr;gap:2%;padding-block:3rem;min-height:min(840px,calc(100svh - 68px))}
+.hero h1{font-size:clamp(4rem,8.6vw,7.6rem);margin:2rem 0;letter-spacing:-.065em}
+.hero h1 i{color:var(--mint);font-weight:400}
+.hero h1 small{font:400 .21em Georgia;letter-spacing:0;color:#c2d0e7}
+.hero-lede{font-size:clamp(17px,1.44vw,20px);color:#bac9df;max-width:45ch}
+.hero-lede strong{font-weight:500}
+.hero-art{width:100%;aspect-ratio:520/560;background:none;border:0;border-radius:0;box-shadow:none;overflow:visible}
+.hero-art:before{inset:0;background:radial-gradient(ellipse,#33dfce22,transparent 65%);opacity:1;mask:none}
+.hero-art:after,.scan-line,.icon-title{display:none}
+.trna-display{inset:0}
+.orbit{width:100%;position:absolute;top:0;left:0;overflow:visible;color:#92e7ff;pointer-events:none}
+.orbit g{transform-origin:260px 267px;animation:rotateRing 90s linear infinite}
+.orbit g+g{animation-duration:56s;animation-direction:reverse}
+.orbit .glint{filter:drop-shadow(0 0 5px #84ffec)}
+.rna-signal{stroke:#fff;stroke-dasharray:.1 13;stroke-width:3;opacity:.82;animation:beads 4s linear infinite}
+.figure-name{position:absolute;bottom:2%;left:3%;font:11px monospace;letter-spacing:.13em;color:#a6bfd9}
+.figure-name b{color:var(--mint);font-weight:400}
+.motion{position:absolute;right:2%;top:0;border:1px solid #a7d8ff44;border-radius:50%;width:40px;height:40px;background:#102338;color:var(--mint);cursor:pointer;z-index:6}
+.motion:hover{border-color:currentColor}
+.hero-art.paused *{animation-play-state:paused!important}
+.focus-card,.collab-panel,.metric,.details-card{background:linear-gradient(130deg,#14263eaa,#0f192d66)}
+.focus-card:hover{border-color:#86eddc70;box-shadow:0 12px 40px #01081755}
+.publication:hover{background:#84e4ff08}
+section{scroll-margin-top:60px}
+@keyframes rotateRing{to{transform:rotate(360deg)}}
+@keyframes beads{to{stroke-dashoffset:-52.4}}
+@keyframes enterText{from{opacity:0;transform:translateY(15px)}}
+@media(prefers-reduced-motion:no-preference){
+.hero>div:first-child>*{animation:enterText .8s cubic-bezier(.2,.8,.2,1) backwards}
+.hero h1{animation-delay:.09s}.hero .hero-lede{animation-delay:.18s}.hero .actions{animation-delay:.27s}
+.focus-card:nth-child(even){transition-delay:.09s}
+}
+@media(max-width:840px){
+.hero{grid-template-columns:1fr;gap:1.6rem;min-height:auto;padding-block:2.6rem}
+.hero-art{order:0;width:min(100%,460px)}
+.hero h1{font-size:15vw;margin:1.3rem 0}
+.hero-lede{margin-bottom:1.25rem;font-size:16px}
+.hero .eyebrow{font-size:10px;letter-spacing:.11em}
+.hero .actions{gap:.5rem}
+.hero .button{font-size:12px;padding:.55rem .74rem}
+.hero .actions a:last-child{border:0;padding-inline:.15rem}
+.figure-name{font-size:9px}
+}
+@media(prefers-reduced-motion:reduce){.hero-art *{animation:none!important}.motion{display:none}}
+}
+@media print{.motion,.orbit,.figure-name{display:none}}
+</style></head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
@@ -1240,7 +1295,7 @@
     <header class="wrap hero" id="top">
       <div>
         <span class="eyebrow">Molecular microbiologist · Madrid</span>
-        <h1>Xibing<br>Xu, PhD</h1>
+        <h1>Xibing <i>Xu</i> <small>PhD</small></h1>
         <p class="hero-lede">
           I study how <strong>bacterial RNA, translation and protein homeostasis</strong> shape growth, stress adaptation and antimicrobial resistance—connecting molecular mechanism with pathogen biology.
         </p>
@@ -1251,8 +1306,18 @@
         </div>
       </div>
 
-      <div class="hero-art" role="img" aria-label="Animated canonical tRNA cloverleaf showing MenT3-driven 3-prime extension and SagAbiEii-driven UCC branching at the anticodon loop">
-        <svg class="trna-display" viewBox="0 0 520 560" aria-hidden="true">
+      <div class="hero-art" role="group" aria-label="Animated canonical tRNA cloverleaf showing MenT3-driven 3-prime extension and SagAbiEii-driven UCC branching at the anticodon loop">
+        <svg class="orbit" viewBox="0 0 520 560" aria-hidden="true" fill="none" stroke="currentColor">
+<circle cx="260" cy="267" r="217" opacity=".14"/>
+<circle cx="260" cy="267" r="239" opacity=".25" stroke-dasharray="1 9.01" stroke-width="5"/>
+<g><circle cx="260" cy="267" r="246" opacity=".34" stroke-dasharray="155 275 54 310 204 548"/>
+<circle class="glint" cx="506" cy="267" r="3" fill="#affff6"/>
+<circle cx="14" cy="267" r="5"/></g>
+<g><circle cx="260" cy="267" r="190" opacity=".14" stroke-dasharray="2 7"/>
+<circle class="glint" cx="70" cy="267" r="3" fill="#b9acff"/>
+<circle cx="450" cy="267" r="2" fill="#fff"/></g></svg>
+<span class="figure-name"><b>01</b> / tRNA REMODELING</span>
+<button type="button" class="motion" aria-label="Pause animation">Ⅱ</button><svg class="trna-display" viewBox="0 0 520 560" aria-hidden="true">
           <defs>
             <linearGradient id="rna-gradient" x1="120" y1="90" x2="410" y2="410" gradientUnits="userSpaceOnUse">
               <stop offset="0" stop-color="#dfff38"/>
@@ -1931,5 +1996,18 @@
       });
     }
   </script>
-</body>
+<script>
+const motionButton=document.querySelector('.motion');
+motionButton.onclick=()=>{
+ const paused=motionButton.parentElement.classList.toggle('paused');
+ motionButton.textContent=paused?'▶':'Ⅱ';
+ motionButton.setAttribute('aria-label',paused?'Play animation':'Pause animation');
+};
+const navItems=[...document.querySelectorAll('.nav-links a')];
+const sectionWatch=new IntersectionObserver(entries=>{
+ for(const entry of entries) if(entry.isIntersecting)
+ navItems.forEach(a=>a.classList.toggle('active',a.hash==='#'+entry.target.id));
+},{rootMargin:'-18% 0px -65% 0px'});
+document.querySelectorAll('section,header.hero').forEach(el=>sectionWatch.observe(el));
+</script></body>
 </html>
