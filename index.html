@@ -1377,7 +1377,7 @@ section{scroll-margin-top:60px}
 <div>
 <details><summary>Structure key　·　PDB coordinates and model limits</summary>
 <p>Author chain IDs are used below. Each link opens the experimental entry. The ribosome scene preserves the experimental complex. The two free tRNA encounters, fragment motion and cellular environment are illustrative.</p>
-<p><b>70S complex</b>　<a href="https://www.rcsb.org/structure/7NBU" target="_blank" rel="noreferrer">7NBU ↗</a> · <i>E. coli</i> 70S with <i>M. tuberculosis</i> HigB1 K95A (Y), cspA mRNA (X), P-site initiator tRNA (V) and a partial E-site tRNA (W). The cutaway uses Cα and C4′ markers for the subunits and additional atoms for the RNA targets and HigB1.</p>
+<p><b>70S complex</b>　<a href="https://www.rcsb.org/structure/7NBU" target="_blank" rel="noreferrer">7NBU ↗</a> · <i>E. coli</i> 70S with <i>M. tuberculosis</i> HigB1 K95A (Y), cspA mRNA (X), P-site initiator tRNA (V) and a partial E-site tRNA (W). The cutaway uses smoothed surfaces derived from subunit Cα and C4′ markers (blue 30S, ivory 50S) and additional atoms for the RNA targets and HigB1.</p>
 <p><b>MenT3</b>　<a target="_blank" rel="noreferrer" href="https://www.rcsb.org/structure/6Y5U">6Y5U ↗</a> A · <b>tRNA<sup>Ser</sup></b>　<a target="_blank" rel="noreferrer" href="https://www.rcsb.org/structure/8P7D">8P7D ↗</a> R. The serine tRNA is a cross-species template from <i>Trichoplusia ni</i>. Coordinates end at C74. A pale connector represents modeled C75 and A76 before the gold extension.</p>
 <p><b>SagAbiEii</b>　<a target="_blank" rel="noreferrer" href="https://www.rcsb.org/structure/9HLO">9HLO ↗</a> B · <b>tRNA<sup>Leu</sup></b>　<a target="_blank" rel="noreferrer" href="https://www.rcsb.org/structure/1WZ2">1WZ2 ↗</a> C. An archaeal leucine tRNA provides the fold. The illustrated branch marks the loop region only.</p>
 <p><b>16S rRNA</b>　The 3′ tail is chain A of 7NBU. Rings are projected from the midpoints of the O3′–P bonds. Neither RelE1 nor RelS is present in the deposited complex. Their sites are sequence-based annotations, not observed binding poses.</p>
@@ -1393,7 +1393,7 @@ section{scroll-margin-top:60px}
 <details><summary>04　Two distinct sites on 16S rRNA</summary>
 <svg viewBox="0 0 530 172" width="100%" role="img" aria-label="16S rRNA from C1517 to U1521. RelE1 cuts after C1517. RelS cuts after C1520." style="max-width:660px;font:16px system-ui;text-anchor:middle;fill:#dce7f1"><path d="M37 78H493" stroke="#7998af" stroke-width="2"/><text x="20" y="84">5′</text><text x="510" y="84">3′</text><circle cx="85" cy="78" r="21" fill="#11253c" stroke="#8aa1bc"/><text x="85" y="84">C</text><text x="85" y="120" font-size="14">1517</text><circle cx="175" cy="78" r="21" fill="#11253c" stroke="#8aa1bc"/><text x="175" y="84">A</text><text x="175" y="120" font-size="14">1518</text><circle cx="265" cy="78" r="21" fill="#11253c" stroke="#dcaef4"/><text x="265" y="84">C</text><text x="265" y="120" font-size="14">1519</text><circle cx="355" cy="78" r="21" fill="#11253c" stroke="#dcaef4"/><text x="355" y="84">C</text><text x="355" y="120" font-size="14">1520</text><circle cx="445" cy="78" r="21" fill="#11253c" stroke="#dcaef4"/><text x="445" y="84">U</text><text x="445" y="120" font-size="14">1521</text><text x="130" y="22" fill="#ffdf92">RelE1</text><path d="M130 32v42m-6 -9l6 9 6 -9" stroke="#ffdf92" stroke-width="2.5" fill="none"/><text x="400" y="22" fill="#eab2ff">RelS</text><path d="M400 32v42m-6 -9l6 9 6 -9" stroke="#eab2ff" stroke-width="2.5" fill="none"/><path d="M244 132H488l-7 -5m7 5 -7 5" fill="none" stroke="#eab2ff"/><text x="362" y="155" fill="#eab2ff" font-size="14">Anti-SD core continues to U1524</text></svg><p>RelE1 cleaves immediately upstream of the anti-Shine–Dalgarno core. It acts on 30S subunits and 70S ribosomes without requiring ongoing translation. RelS cleaves within the core, three nucleotides farther toward the 3′ end. The diagram uses mycobacterial numbering. Aligning the conserved CACCUCCU segment maps C1517–A1518 to C1533–A1534 and C1520–U1521 to C1536–U1537 in 7NBU chain A. Both markers are shown on the intact RNA.</p>
 <p><a href="https://doi.org/10.1093/nar/gkaf1070">RelE1 · Fig. 5 (2025) ↗</a>　<a href="https://doi.org/10.1093/nar/gkag571">RelS · Fig. 5C–D (2026) ↗</a></p><button data-at="27.9">Replay the two sites</button></details>
-<details><summary>05　From protein synthesis to membrane quality control</summary><p>The gold chain and membrane assembly introduce a research question about the fate of newly made proteins. Their placement does not establish a direct interaction, a stoichiometry or an experimentally determined FloA–NfeD structure.</p><button data-at="36">Replay protein journey</button></details>
+<details><summary>05　From protein synthesis to membrane quality control</summary><p>The rose ribbon and membrane assembly introduce a research question about the fate of newly made proteins. Their placement does not establish a direct interaction, a stoichiometry or an experimentally determined FloA–NfeD structure.</p><button data-at="36">Replay protein journey</button></details>
 </div></aside><div class="metric-band" aria-label="Career highlights">
       <div class="wrap metrics">
         <div class="metric"><strong>14</strong><span>peer-reviewed articles</span></div>
@@ -1697,7 +1697,7 @@ const {sin,cos,sqrt,PI,exp}=Math, tau=2*PI;
 let seed=413, data=[];
 function rand(){return (seed=seed*16807%2147483647)/2147483647}
 function jitter(){return rand()-.5}
-const palette=['5fe4ce','317f96','7395b5','485981','f0bb62','ffdf92','ff826c','377f90','c3e6ee','8395c1','eab2ff','50f5da','fff7bb','ffb39c'].map(s=>s.match(/../g).map(x=>parseInt(x,16)/255));
+const palette=['5fe4ce','317f96','7395b5','485981','f0bb62','ffdf92','ff826c','377f90','c3e6ee','8395c1','eab2ff','50f5da','fff7bb','ffb39c','ff7399','849ee6','e6e1d3'].map(s=>s.match(/../g).map(x=>parseInt(x,16)/255));
 function point(x,y,z,r,c,k=0,v=1){data.push(x,y,z,r,...palette[c].map(a=>a*v),k)}
 function cluster(x,y,z,a,b,d,count,c,r,k=0){
  for(let i=0;i<count;i++){
@@ -1711,7 +1711,68 @@ function sites(key,emit){
  const [lo,step,bytes]=pdb[key],src=atob(bytes);
  for(let i=0;i<src.length;i+=3)emit(...lo.map((x,j)=>x+step*src.charCodeAt(i+j)))
 }
-for(let j=0;j<2;j++)sites('r'+j,(x,y,z)=>point(x,y,z,.04,j?2:7,40+j));
+// Surface nets over a smoothed density of the two deposited subunits.
+const triangles=[];
+function envelope(key,id){
+ const N=77,row=N*N,H=.037,grid=new Float32Array(row*N),idx=new Int32Array(grid.length),nodes=[null];
+ const axes=[1,N,row],delta=[0,1,N,N+1,row,row+1,row+N,row+N+1];
+ sites(key,(x,y,z)=>{
+  x=x/H+37;y=y/H+27;z=z/H+38;
+  const X=Math.round(x),Y=Math.round(y),Z=Math.round(z);
+  for(let k=Z-4;k<=Z+4;k++)for(let j=Y-4;j<=Y+4;j++)for(let i=X-4;i<=X+4;i++){
+   const r=(i-x)**2+(j-y)**2+(k-z)**2;
+   if(r<17)grid[i+j*N+k*row]+=exp(-.53*r)
+  }
+ });
+ const level=.76;
+ for(let k=1;k<N-2;k++)for(let j=1;j<N-2;j++)for(let i=1;i<N-2;i++){
+  const p=i+N*j+row*k;let mask=0;
+  for(let c=0;c<8;c++)if(grid[p+delta[c]]>level)mask|=1<<c;
+  if(!mask||mask===255)continue;
+  const center=[0,0,0],normal=[0,0,0];let count=0;
+  for(let a=0;a<3;a++)for(let c=0;c<8;c++){
+   if(c&(1<<a))continue;
+   const lo=grid[p+delta[c]],hi=grid[p+delta[c]+axes[a]];
+   normal[a]+=lo-hi;
+   if((lo>level)===(hi>level))continue;
+   for(let b=0;b<3;b++)center[b]+=(c>>b)&1;
+   center[a]+=(level-lo)/(hi-lo);count++;
+  }
+  const len=Math.hypot(...normal)||1;
+  idx[p]=nodes.push([(i-37+center[0]/count)*H,(j-27+center[1]/count)*H,(k-38+center[2]/count)*H,0,...normal.map(v=>v/len),id])-1;
+  for(let a=0;a<3;a++){
+   if((grid[p]>level)===(grid[p+axes[a]]>level))continue;
+   let b=axes[(a+1)%3],c=axes[(a+2)%3];
+   const A=nodes[idx[p]],B=nodes[idx[p-b]],C=nodes[idx[p-b-c]],D=nodes[idx[p-c]];
+   if(B&&C&&D)triangles.push(...A,...B,...C,...A,...C,...D)
+  }
+ }
+}
+function chain(u){
+ const q=u*62,s=.105+.185*sin(PI*u)**2;
+ return [.24+.44*sin(9*u)+s*cos(q)+1.08*u,1.05+6.84*u+.095*sin(q*.47),s*sin(q)+.23*cos(10*u)]
+}
+function ribbon(){
+ let prev;
+ for(let i=0;i<=580;i++){
+  const u=i/580,p=chain(u),v=chain(u+.0001).map((x,j)=>x-p[j]);
+  const unit=a=>a.map(x=>x/Math.hypot(...a)),cross=(a,b)=>a.map((_,j)=>a[(j+1)%3]*b[(j+2)%3]-a[(j+2)%3]*b[(j+1)%3]);
+  const A=unit(cross(v,[cos(u*62),0,sin(u*62)])),B=unit(cross(v,A)),ring=[];
+  for(let j=0;j<12;j++){
+   let a=j*tau/12,n=unit(A.map((x,k)=>x*cos(a)*.38+B[k]*sin(a)));
+   ring.push([...p.map((x,k)=>x+.085*A[k]*cos(a)+.032*B[k]*sin(a)),0,...n,52])
+  }
+  if(prev)for(let j=0;j<12;j++){
+   const k=(j+1)%12;
+   triangles.push(...prev[j],...prev[k],...ring[j],...ring[j],...prev[k],...ring[k])
+  }
+  prev=ring
+ }
+}
+if(gl){envelope('r0',50);envelope('r1',51);ribbon()}
+const meshCount=triangles.length/8;
+
+if(!gl)for(let j=0;j<2;j++)sites('r'+j,(x,y,z)=>point(x,y,z,.05,j?16:15,40+j));
 sites('r2',(x,y,z)=>point(x,y,z,.029,11,42));
 sites('r3',(x,y,z)=>point(x,y,z,.016,9,43));
 const messageStart=data.length/8;
@@ -1736,10 +1797,7 @@ function substrate(key,x,y,branch){
 substrate('8P7D',1.86,.94,false);
 substrate('1WZ2',3.21,.94,true);
 // The chain remains in the same world coordinates throughout the flight.
-for(let i=0;i<1200;i++){
- let u=i/1200,q=u*89,s=.12+.23*sin(PI*u)**2;
- point(.24+.44*sin(9*u)+s*cos(q)+1.08*u,1.05+6.84*u+.13*sin(q*.47),s*sin(q)+.23*cos(10*u),.067+rand()*.03,i%9<3?5:4,2)
-}
+if(!gl)for(let i=0;i<1200;i++)point(...chain(i/1200),.052,14,2);
 for(let i=-49;i<=49;i++)for(let j=-23;j<=23;j++){
  let x=i*.165,z=j*.165,y=sqrt(64-z*z);
  if((x-1.6)**2+z*z<.76)continue;
@@ -1771,7 +1829,7 @@ for(let i=0;i<67000;i++){
  let x=36*jitter(),a=tau*rand(),r=sqrt(64-Math.max(0,Math.abs(x)-10)**2);
  point(x,r*cos(a),r*sin(a),.043+rand()*.103,x< -8?2:0,1,.65+rand()*.4)
 }
-const vertices=new Float32Array(data);data=null;
+const vertices=new Float32Array(data.length+triangles.length);vertices.set(data);vertices.set(triangles,data.length);triangles.length=0;data=null;
 let prog;
 function init(){
  prog=gl.createProgram();
@@ -1785,11 +1843,11 @@ function init(){
  uniform vec4 cam,rot;
  uniform vec2 size;
  varying vec4 tint;
- varying float blur;
+ varying float blur;varying vec4 surface;
  void main(){
  vec3 p=pos.xyz;
  float k=ink.a,t=cam.w,d=cam.z;
- if(k==2.)p.xz+=.07*vec2(sin(p.y*4.+t),cos(p.y*4.+t));
+ if(k==2.||k==52.)p.xz+=.07*vec2(sin(p.y*4.+t),cos(p.y*4.+t));
  if(k>=3.&&k<=5.){float a=t*1.5+k*2.094;p.xy+=vec2(.12*sin(a),.16*cos(a));if(k==5.)p.x+=.45*(1.+cos(a));}
  if(k==6.)p.y+=.053*sin(t*1.5+p.x*2.+p.z);
  if(k==7.)p.xy+=.19*vec2(sin(t+p.z),cos(t+p.x));
@@ -1817,15 +1875,22 @@ function init(){
  mat2 pitch=mat2(cos(rot.y),sin(rot.y),-sin(rot.y),cos(rot.y));
  p.yz=pitch*p.yz;n.yz=pitch*n.yz;
  p.xy=mat2(cos(rot.z),sin(rot.z),-sin(rot.z),cos(rot.z))*p.xy;
+ surface=vec4(0.);
+ if(k>=50.){
+ vec3 norm=ink.xyz;
+ norm.xz=yaw*norm.xz;norm.yz=pitch*norm.yz;
+ norm.xy=mat2(cos(rot.z),sin(rot.z),-sin(rot.z),cos(rot.z))*norm.xy;
+ surface=vec4(norm,k);
+ }
  float depth=d-p.z;
  float focal=min(size.x*.94,size.y*1.23);
  gl_Position=vec4(p.xy*2.*focal/size,depth-.15,depth);
  float fade=smoothstep(.2,.52,depth/d)*grow;
  float focus=smoothstep(21.,22.9,clock)*(1.-smoothstep(33.,35.,clock));
  float tail=smoothstep(26.,28.4,clock)*(1.-smoothstep(33.,35.,clock));
- if(k==40.||k==41.||k==44.){
- float slice=smoothstep(5.,9.,clock)*(1.-smoothstep(35.,39.,clock));
- fade*=1.-slice*smoothstep(-.075,.06,pos.z);
+ if(k==40.||k==41.||k==44.||k==50.||k==51.){
+ float slice=smoothstep(9.,10.8,clock)*(1.-smoothstep(33.,35.,clock));
+ fade*=1.-smoothstep(.0,.17,pos.z+1.4*slice-1.28);
  fade*=1.-.6*smoothstep(10.,12.,clock)*(1.-smoothstep(33.,36.,clock));
  fade*=1.-focus*smoothstep(-.23,-.025,pos.z);
  }
@@ -1836,7 +1901,7 @@ function init(){
  if(k<10.)fade*=1.-focus;
  float flash=0.;
  if(k==10.||k==11.)flash=(1.-smoothstep(.0,.04,distance(pos.xyz,vec3(.14356,-.05539,.01733))))*(1.-smoothstep(.0,.7,abs(clock-23.8)));
- if(k==14.||k==15.||(k>=20.&&k<30.))fade*=1.-smoothstep(20.,22.5,clock);
+ if(k==14.||k==15.||(k>=20.&&k<30.))fade*=(1.-smoothstep(20.,22.5,clock))*smoothstep(9.2,10.8,clock);
  if(k<10.&&k!=1.)fade*=1.-.69*smoothstep(10.,12.,clock)*(1.-smoothstep(33.,36.,clock));
  
  if(k==12.||k==13.||k==14.||k==15.||(k>=20.&&k<40.))blur=0.;
@@ -1850,12 +1915,28 @@ function init(){
  if(k==7.)fade*=.65;
  gl_PointSize=clamp(2.*radius+blur*3.,1.,104.);
  tint=vec4(ink.rgb*mix(.24,1.,smoothstep(-.63,.18,p.z/d))+flash*vec3(1.,.85,.54),fade);
- if(fade<.005)gl_Position=vec4(3.,3.,3.,1.);
+ if(k==52.)fade*=(1.-focus)*smoothstep(33.,35.,clock)*(1.-smoothstep(50.,55.,clock));
+ if(k>=50.)tint=vec4(pos.xyz,fade);
+ if(k<50.&&fade<.005)gl_Position=vec4(3.,3.,3.,1.);
  }`);
  shader(gl.FRAGMENT_SHADER,`
  precision mediump float;
- varying vec4 tint;varying float blur;
+ varying vec4 tint;varying float blur;varying vec4 surface;
  void main(){
+ if(surface.w>49.){
+ if(tint.a<.08)discard;
+ vec3 N=normalize(surface.xyz);
+ bool peptide=surface.w>51.5;
+ vec3 base=peptide?vec3(1.,.28,.47):(surface.w>50.5?vec3(.91,.88,.81):vec3(.36,.52,.86));
+ vec3 light=normalize(vec3(-.48,.78,.62));
+ float key=max(0.,dot(N,light));
+ float spec=pow(max(0.,dot(N,normalize(light+vec3(0.,0.,1.)))),peptide?24.:14.);
+ float rim=pow(1.-abs(N.z),2.5);
+ float fill=max(0.,dot(N,vec3(.74,-.45,.46)));
+ float ao=peptide?1.:.55+.45*smoothstep(-.65,.8,tint.z);
+ vec3 lit=base*(.32+.67*key+.18*fill)*ao+vec3(.48,.74,1.)*rim*.23+spec*(peptide?.38:.13);
+ gl_FragColor=vec4(lit,tint.a);return;
+ }
  vec2 uv=gl_PointCoord*2.-1.;float r=dot(uv,uv);
  if(r>.77)discard;
  vec3 n=vec3(uv,sqrt(1.-r));
@@ -1871,12 +1952,12 @@ function init(){
 }
 if(gl)init();
 const path=[
- [0,0,0,50,-.37,.03,.38],[4,0,.4,39,-.13,.09,.26],[9,0,.15,9,.23,.05,.06],
+ [0,0,0,50,-.37,.03,.38],[4,0,.4,39,-.13,.09,.26],[9,0,.4,4.1,.38,.07,.08],
  [10.5,.36,.25,4.6,.15,0,-.07],[12.5,1.97,1.03,2.92,-.13,0,.035],[15.4,2.02,1.04,2.91,.08,0,-.04],
  [17.6,3.19,.84,2.97,.1,0,0],[20.1,3.15,.82,2.95,-.08,0,.025],
  [21.8,.55,.09,2.45,.06,0,.08],[23.6,.107,-.03,.62,.03,0,0],[25.7,.135,-.045,.56,-.09,.02,-.04],[27.2,-.11,-.09,1.22,0,0,0],
  [28.9,-.275,-.119,.32,0,0,0],[30.4,-.28,-.12,.29,0,0,0],[31.8,-.321,-.103,.32,0,0,0],[33,-.319,-.104,.36,0,0,0],
- [35,.1,.07,4.35,.18,.03,-.12],[38,.51,1.93,3.9,-.47,.16,-.32],[41,.91,4.62,3.24,.15,-.06,-.4],
+ [35,.1,.54,3.98,.25,.03,-.12],[38,.51,1.93,3.9,-.47,.16,-.32],[41,.91,4.62,3.24,.15,-.06,-.4],
  [45,1.56,7.03,4.81,.49,-.41,-.23],[49,1.54,7.02,6.12,.03,-.21,.12],
  [53,.5,3.65,19,-.45,.17,.3],[58,0,0,50,-.37,.03,.38]
 ];
@@ -1899,6 +1980,7 @@ function render(){
  gl.uniform4f(gl.getUniformLocation(prog,'cam'),x,y,d,phase*6);
  gl.uniform4f(gl.getUniformLocation(prog,'rot'),a,b,z,t);
  gl.uniform2f(gl.getUniformLocation(prog,'size'),w,h);
+ gl.drawArrays(gl.TRIANGLES,vertices.length/8-meshCount,meshCount);
  gl.drawArrays(gl.POINTS,0,solid);
  // Depth-isolated RNA pass for the active-site cutaway, without moving the toxin.
  if(t>21.7&&t<28.4){
@@ -1944,7 +2026,7 @@ function render(){
  [27.5,'mRNA cleavage','7NBU · X · C31 ↓ A32','#ff927d'],
  [30.85,'RelE1 · mapped site','7NBU · A · C1533 ↓ A1534','#ffe49e'],[34,'RelS · mapped site','7NBU · A · C1536 ↓ U1537','#86ffeb'],
  [37,'Translation machinery','Independent mechanisms · schematic','#a2c6ec'],
- [43,'Protein synthesis','Following a nascent peptide','#f6c371'],
+ [43,'Protein synthesis','Rose ribbon · nascent peptide','#ff87aa'],
  [52,'Membrane proteostasis','Conceptual model · not to scale','#89ded8'],
  [59,'Cellular adaptation','From molecules back to the cell','#86dfd3']
  ].find(row=>t<row[0]);
