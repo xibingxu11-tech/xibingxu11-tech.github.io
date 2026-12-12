@@ -1330,172 +1330,22 @@ section{scroll-margin-top:60px}
 @media(max-height:599px){#top{height:auto}.cinema{position:relative;top:0;height:610px}}
 @media(prefers-reduced-motion:reduce){#top{height:auto}}
 @media print{#top,.cinema,.stage{height:auto;min-height:0;display:block;position:static;background:white}.track,.scene{display:none}.story *{color:black!important}}
+
+#top{height:auto}.cinema{position:relative;top:0}
+#life{width:160%;left:-30%;mask-image:linear-gradient(90deg,transparent 11%,#000 34%);touch-action:pan-y}
+.track input{flex:1;min-width:40px;height:3px;accent-color:#98f1dd;cursor:pointer}
+.track time,.track label{font:11px monospace;letter-spacing:.11em;color:#a8c9da}
+.track .toggle{font-size:12px}
+.scene small{font-size:11px;color:#bfdfec;background:#061322aa;padding:7px;letter-spacing:.09em;border-radius:4px}
+@media(max-width:760px){#life{width:112%;left:-6%;mask-image:linear-gradient(transparent,#000 10%,#000 91%,transparent)}.track label{display:none}.track{gap:10px}.scene small{font-size:9px}}
 </style>
 <header id="top"><div class="cinema">
 <div class="wrap stage"><div class="story">
 <div class="eyebrow">Xibing Xu, PhD · Molecular microbiologist</div>
 <h1>The Molecular<br>Logic of <i>Bacterial<br>Survival</i></h1>
 <p>I study how bacteria control the proteins they make, keep them functional and adapt to changing conditions.</p>
-</div><div class="scene"><canvas id="life" aria-label="Rotating bacterial cell with DNA and ribosomes"></canvas><div class="hero-art" role="group" aria-label="Animated canonical tRNA cloverleaf showing MenT3-driven 3-prime extension and SagAbiEii-driven UCC branching at the anticodon loop">
-        <svg class="orbit" viewBox="0 0 520 560" aria-hidden="true" fill="none" stroke="currentColor">
-<circle cx="260" cy="267" r="217" opacity=".14"/>
-<circle cx="260" cy="267" r="239" opacity=".25" stroke-dasharray="1 9.01" stroke-width="5"/>
-<g><circle cx="260" cy="267" r="246" opacity=".34" stroke-dasharray="155 275 54 310 204 548"/>
-<circle class="glint" cx="506" cy="267" r="3" fill="#affff6"/>
-<circle cx="14" cy="267" r="5"/></g>
-<g><circle cx="260" cy="267" r="190" opacity=".14" stroke-dasharray="2 7"/>
-<circle class="glint" cx="70" cy="267" r="3" fill="#b9acff"/>
-<circle cx="450" cy="267" r="2" fill="#fff"/></g></svg>
-<svg class="trna-display" viewBox="0 0 520 560" aria-hidden="true">
-          <defs>
-            <linearGradient id="rna-gradient" x1="120" y1="90" x2="410" y2="410" gradientUnits="userSpaceOnUse">
-              <stop offset="0" stop-color="#dfff38"/>
-              <stop offset=".18" stop-color="#7bf0bf"/>
-              <stop offset=".56" stop-color="#52cfbc"/>
-              <stop offset="1" stop-color="#8aa7ff"/>
-            </linearGradient>
-            <filter id="rna-blur" x="-40%" y="-40%" width="180%" height="180%">
-              <feGaussianBlur stdDeviation="11"/>
-            </filter>
-            <filter id="rna-shadow" x="-40%" y="-40%" width="180%" height="180%">
-              <feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#001317" flood-opacity=".68"/>
-              <feDropShadow dx="0" dy="0" stdDeviation="3" flood-color="#69e7c7" flood-opacity=".24"/>
-            </filter>
-            <filter id="rung-glow" x="-80%" y="-80%" width="260%" height="260%">
-              <feGaussianBlur stdDeviation="1.3" result="blur"/>
-              <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-            </filter>
-            <filter id="base-glow" x="-90%" y="-90%" width="280%" height="280%">
-              <feDropShadow dx="0" dy="0" stdDeviation="4" flood-color="#dfff38" flood-opacity=".55"/>
-            </filter>
-            <filter id="pink-glow" x="-90%" y="-90%" width="280%" height="280%">
-              <feDropShadow dx="0" dy="0" stdDeviation="4" flood-color="#ff557c" flood-opacity=".48"/>
-            </filter>
-            <g id="trna-shape">
-              <path d="M240 214 C239 183 239 142 239 75"/>
-              <path d="M281 75 C281 142 281 183 280 214"/>
-              <path d="M241 204 L177 190 C158 163 119 160 99 185 C79 210 96 247 126 252 C151 256 172 238 174 216 L240 225"/>
-              <path d="M246 226 L239 341 C219 357 218 389 238 406 C260 424 292 415 304 390 C314 370 304 350 286 340 L278 226"/>
-              <path d="M280 204 L344 190 C362 163 401 160 422 184 C443 209 426 247 397 252 C371 257 350 239 348 216 L281 225"/>
-              <path d="M283 231 L326 260 L354 286 C365 268 391 267 405 283 C422 303 408 335 382 338 C360 340 344 324 344 304 L302 250 Q292 240 283 231"/>
-            </g>
-          </defs>
-
-          <text x="19" y="32" class="icon-title">tRNA REMODELING</text>
-
-          <line x1="28" y1="115" x2="492" y2="115" class="scan-line"/>
-
-          <g transform="translate(0 24)">
-          <g class="rna-form">
-            <use href="#trna-shape" class="rna-glow"/>
-            <use href="#trna-shape" class="rna-underlay"/>
-            <use href="#trna-shape" class="rna-backbone"/>
-            <use href="#trna-shape" class="rna-signal"/>
-
-            <g class="base-pairs">
-              <line x1="241" y1="91" x2="279" y2="91"/>
-              <line x1="241" y1="106" x2="279" y2="106"/>
-              <line x1="241" y1="121" x2="279" y2="121"/>
-              <line x1="241" y1="136" x2="279" y2="136"/>
-              <line x1="241" y1="151" x2="279" y2="151"/>
-              <line x1="241" y1="166" x2="279" y2="166"/>
-              <line x1="241" y1="181" x2="279" y2="181"/>
-              <line x1="241" y1="196" x2="279" y2="196"/>
-
-              <line x1="224" y1="200" x2="224" y2="222"/>
-              <line x1="208" y1="197" x2="208" y2="220"/>
-              <line x1="192" y1="194" x2="192" y2="218"/>
-              <line x1="177" y1="191" x2="174" y2="215"/>
-
-              <line x1="245" y1="247" x2="280" y2="247"/>
-              <line x1="244" y1="265" x2="282" y2="265"/>
-              <line x1="243" y1="283" x2="283" y2="283"/>
-              <line x1="242" y1="301" x2="284" y2="301"/>
-              <line x1="241" y1="319" x2="285" y2="319"/>
-              <line x1="240" y1="336" x2="286" y2="336"/>
-
-              <line x1="296" y1="200" x2="296" y2="222"/>
-              <line x1="312" y1="197" x2="312" y2="220"/>
-              <line x1="328" y1="194" x2="328" y2="218"/>
-              <line x1="344" y1="191" x2="348" y2="215"/>
-
-              <line x1="299" y1="242" x2="292" y2="246"/>
-              <line x1="311" y1="250" x2="302" y2="253"/>
-              <line x1="323" y1="258" x2="313" y2="262"/>
-              <line x1="335" y1="270" x2="325" y2="276"/>
-              <line x1="347" y1="282" x2="338" y2="290"/>
-            </g>
-
-            <circle cx="241" cy="214" r="5.5" class="junction-node"/>
-            <circle cx="279" cy="214" r="5.5" class="junction-node"/>
-            <circle cx="246" cy="226" r="5.5" class="junction-node"/>
-            <circle cx="280" cy="226" r="5.5" class="junction-node"/>
-
-            <path pathLength="1" d="M281 75 Q292 68 304 58" class="growth-link tail-growth tail-link-c1"/>
-            <path pathLength="1" d="M304 58 Q316 50 329 47" class="growth-link tail-growth tail-link-c2"/>
-            <path pathLength="1" d="M329 47 Q342 47 354 55" class="growth-link tail-growth tail-link-a"/>
-            <path pathLength="1" d="M354 55 Q367 47 380 44" class="growth-link tail-growth tail-link-x1"/>
-            <path pathLength="1" d="M380 44 Q392 46 403 56" class="growth-link tail-growth tail-link-x2"/>
-
-            <g transform="translate(304 58)">
-              <g class="nucleotide tail-c1"><circle r="13"/><text y=".5">C</text></g>
-            </g>
-            <g transform="translate(329 47)">
-              <g class="nucleotide tail-c2"><circle r="13"/><text y=".5">C</text></g>
-            </g>
-            <g transform="translate(354 55)">
-              <g class="nucleotide tail-a"><circle r="13"/><text y=".5">A</text></g>
-            </g>
-            <g transform="translate(380 44)">
-              <g class="nucleotide tail-extra tail-x1"><circle r="11"/><text y=".5">C</text></g>
-            </g>
-            <g transform="translate(403 56)">
-              <g class="nucleotide tail-extra tail-x2"><circle r="11"/><text y=".5">C</text></g>
-            </g>
-
-            <text x="400" y="18" class="process-label extending-label">EXTENDING</text>
-            <path d="M416 81 Q404 69 392 61" class="enzyme-link ment3-link"/>
-            <g transform="translate(452 92)">
-              <g class="enzyme-icon ment3-icon">
-                <path d="M-40 -13 Q-31 -25 -15 -22 L4 -26 Q20 -23 24 -13 L39 -5 Q43 8 32 17 L17 22 L1 18 L-15 23 Q-31 21 -35 10 Q-45 2 -40 -13 Z" class="enzyme-shell"/>
-                <path d="M-28 -7 Q-20 -16 -9 -10 M13 -15 Q25 -10 29 1 M-24 12 Q-13 17 -4 11" class="enzyme-core"/>
-                <circle cx="-31" cy="-5" r="2.5" class="enzyme-dot"/>
-                <circle cx="30" cy="6" r="2.5" class="enzyme-dot"/>
-                <text x="0" y="1">MenT3</text>
-              </g>
-            </g>
-
-            <path pathLength="1" d="M270 408 Q282 414 294 420" class="growth-link branch-growth branch-link-u"/>
-            <path pathLength="1" d="M294 420 Q309 426 323 431" class="growth-link branch-growth branch-link-c1"/>
-            <path pathLength="1" d="M323 431 Q338 431 353 426" class="growth-link branch-growth branch-link-c2"/>
-            <circle cx="270" cy="408" r="7" class="branch-point"/>
-
-            <g transform="translate(294 420)">
-              <g class="nucleotide branch-base branch-u"><circle r="14"/><text y=".5">U</text></g>
-            </g>
-            <g transform="translate(323 431)">
-              <g class="nucleotide branch-base branch-c1"><circle r="14"/><text y=".5">C</text></g>
-            </g>
-            <g transform="translate(353 426)">
-              <g class="nucleotide branch-base branch-c2"><circle r="14"/><text y=".5">C</text></g>
-            </g>
-            <text x="323" y="465" class="process-label branching-label">BRANCHING</text>
-            <path d="M381 474 Q368 450 353 433" class="enzyme-link abieii-link"/>
-            <g transform="translate(433 497)">
-              <g class="enzyme-icon abieii-icon">
-                <path d="M-51 -13 Q-42 -25 -25 -22 L-8 -26 L9 -21 L26 -24 Q43 -21 46 -9 Q56 0 48 12 Q39 23 23 20 L6 24 L-10 19 L-29 23 Q-45 19 -46 8 Q-56 -1 -51 -13 Z" class="enzyme-shell"/>
-                <path d="M-40 -5 Q-31 -15 -20 -9 M27 -14 Q39 -8 39 3 M-35 12 Q-24 18 -14 11" class="enzyme-core"/>
-                <circle cx="-43" cy="-3" r="2.5" class="enzyme-dot"/>
-                <circle cx="42" cy="6" r="2.5" class="enzyme-dot"/>
-                <text x="0" y="1">SagAbiEii</text>
-              </g>
-            </g>
-          </g>
-          </g>
-        </svg>
-      </div>
-    <small>01 / 06　 CELL · SCHEMATIC</small></div></div>
-<div class="wrap track" aria-label="Scenes"><button class="toggle" aria-label="Pause animation">❚❚</button><a href="#research">Research ↓</a></div>
+</div><div class="scene"><canvas id="life" aria-label="A continuous journey inside a bacterium, from translation to membrane protein quality control"></canvas><small>Bacterial cell · schematic</small></div></div>
+<div class="wrap track" aria-label="Animation playback"><button class="toggle" aria-label="Pause animation">❚❚</button><label for="seek">MOLECULAR JOURNEY</label><input id="seek" aria-label="Animation timeline" type="range" min="0" max="4200" value="0"><time>0:00 / 0:42</time><a href="#research">Research ↓</a></div>
 </div></header>
 <div class="metric-band" aria-label="Career highlights">
       <div class="wrap metrics">
@@ -1794,152 +1644,192 @@ section{scroll-margin-top:60px}
   </script>
 <script>
 (()=>{
-const $=q=>document.querySelector(q), root=$('#top'), c=$('#life'), ctx=c.getContext('2d'), art=$('.scene .hero-art'), toggle=$('.toggle'), reduce=matchMedia('(prefers-reduced-motion: reduce)');
-const scenes=[
-['Cell',$('.story h1').innerHTML,$('.story p').textContent,c.ariaLabel],
-['Translation','Reading the<br><i>message</i>','A ribosome moves along an mRNA strand. Each incoming tRNA delivers an amino acid to the growing protein chain.','Two ribosomal subunits surround blue mRNA as teal tRNAs deliver a gold peptide chain'],
-['RNA','Rewriting<br><i>translation</i>','What happens when the translator itself changes? MenT extends the acceptor end of tRNA, while AbiEii adds a branch near the anticodon.','tRNA remodeling'],
-['Folding','A chain takes<br><i>shape</i>','As a new protein emerges from the ribosome, parts of the chain can already begin to fold. How does the cell guide that process?','Gold peptide folds beside a ribosome'],
-['Membrane','Keeping proteins<br><i>functional</i>','The membrane is a crowded environment. I study how FloA and NfeD assemble there and how this organization relates to protein quality control.','Protein assemblies in a moving lipid bilayer'],
-['Survival','Surviving<br><i>change</i>','When conditions change, which proteins should a bacterium make, protect or remove? I ask how these decisions shape survival under stress.','A group of cells in a changing environment']
-];
-let n=-1,t=0,last=0,start=0,paused=reduce.matches,view=true,mx=0,my=0,px=0,py=0,w,h;
-const buttons=scenes.map(([name],i)=>{
- const b=document.createElement('button');b.innerHTML='<span>0'+(i+1)+'</span><b>'+name+'</b>';b.ariaLabel=name;
- b.onclick=()=>{if(span()>0)scrollTo({top:scrollY+root.getBoundingClientRect().top-68+span()*i/5,behavior:'instant'});select(i)};
- toggle.before(b);return b
-});
-function span(){return root.offsetHeight-$('.cinema').offsetHeight}
-function select(i){
- if(n===i)return;
- n=i;start=t;
- const [name,title,copy,desc]=scenes[i];
- $('.story h1').innerHTML=title;$('.story p').textContent=copy;
- $('.scene small').textContent='0'+(i+1)+' / 06　 '+name.toUpperCase()+' · SCHEMATIC';
- buttons.forEach((b,j)=>b.setAttribute('aria-current',j===i));
- art.style.display=i===2?'block':'none';c.ariaLabel=desc;
- if(!paused){for(const el of [$('.story'),$('.scene')])el.animate([{opacity:.25,transform:'translateY(9px)'},{opacity:1,transform:'none'}],{duration:480,easing:'ease-out'})}
- draw()
-}
-function scrollScene(){
- if(span()>0)select(Math.min(5,Math.max(0,Math.round((68-root.getBoundingClientRect().top)/span()*5))));
- else if(n<0)select(0)
-}
-function playback(){
- toggle.textContent=paused?'▶':'❚❚';toggle.ariaLabel=paused?'Play animation':'Pause animation';
- art.classList.toggle('paused',paused);toggle.hidden=reduce.matches
-}
-toggle.onclick=()=>{paused=!paused;playback()};
-reduce.onchange=()=>{paused=reduce.matches;playback();scrollScene()};
-const {cos,sin,PI}=Math, tau=2*PI;
-let seed=891;
-function rnd(){return (seed=seed*16807%2147483647)/2147483647}
-const colors=['#68eddf','#498dff','#ffbf63','#b897ff','#d7ffff','#258cae'];
-const sprites=colors.map(color=>{
- const a=document.createElement('canvas');a.width=a.height=64;
- const g=a.getContext('2d'),f=g.createRadialGradient(22,17,0,32,32,32);
- [ [0,'#ffffff'],[.24,color],[.8,color+'99'],[.96,'#122440'],[1,color] ].forEach(([p,v])=>f.addColorStop(p,v));
- g.fillStyle='#061933';g.arc(32,32,32,0,tau);g.fill();g.fillStyle=f;g.fill();return a
-});
-const shell=[],dust=[],cloud=[];
-for(let i=0;i<8000;i++){
- let x=rnd()*3.24-1.62,a=rnd()*tau,r=Math.sqrt(Math.max(0,.68**2-Math.max(0,Math.abs(x)-.94)**2));
- shell.push([x,r*cos(a),r*sin(a),.002+rnd()**4*.009])
-}
-for(let i=0;i<350;i++){
- let a=rnd()*tau,z=rnd()*2-1,r=Math.sqrt(1-z*z);
- cloud.push([cos(a)*r,sin(a)*r,z,.065+rnd()*.085]);
- dust.push([rnd(),rnd(),rnd()])
-}
-function draw(){
- if(!w||n<0)return;
- ctx.clearRect(0,0,w,h);ctx.save();ctx.translate(w/2,h/2);
- let scale=(paused?1:1-.09*Math.exp(-3*(t-start)))*Math.min(w/(n===4?5.3:4.15),h/3.6),points=[];
- ctx.scale(scale,scale);
- for(const [x,y,z] of dust){
- ctx.globalAlpha=.12+.34*z;ctx.fillStyle=colors[z>.9?2:0];
- ctx.fillRect(((x+t*.004*z)%1-.5)*w/scale+px*z,(y-.5)*h/scale+.09*sin(t*.4+11*x),.012*z,.012*z)
- }
- let yaw=.35*sin(t*.37)+px, tilt=-.48+.09*sin(t*.46)+py,spin=t*.23;
- const Y=cos(yaw),S=sin(yaw),C=cos(tilt),D=sin(tilt),A=cos(spin),B=sin(spin);
- function bead(x,y,z,r,col,alpha=1,flat=false){
- const k=5/(5-z);
- points.push([x*k,y*k,z,r*k,col,alpha,flat])
- }
- function cell(u,v,size,opacity,count){
- function put(x,y,z,r,col,alpha,flat){
- let b=y*A-z*B,d=z*A+y*B,a=x*Y-d*S;
- bead(u+size*(a*C-b*D),v+size*(a*D+b*C),size*(x*S+d*Y),size*r,col,opacity*alpha,flat)
- }
+const $=q=>document.querySelector(q),canvas=$('#life'),bar=$('#seek'),btn=$('.toggle'),motion=matchMedia('(prefers-reduced-motion: reduce)');
+let gl=canvas.getContext('webgl',{alpha:true,antialias:true,premultipliedAlpha:false});
+const {sin,cos,sqrt,PI,exp}=Math, tau=2*PI;
+let seed=413, data=[];
+function rand(){return (seed=seed*16807%2147483647)/2147483647}
+function jitter(){return rand()-.5}
+const palette=['65dfd7','2394ab','8bc8ff','7c85d9','feb257','ffdd98','f57e67','41baad','cedcfa','b6a2ee'].map(s=>s.match(/../g).map(x=>parseInt(x,16)/255));
+function point(x,y,z,r,c,k=0,v=1){data.push(x,y,z,r,...palette[c].map(a=>a*v),k)}
+function cluster(x,y,z,a,b,d,count,c,r,k=0){
  for(let i=0;i<count;i++){
- let [x,y,z,r]=shell[i],edge=Math.exp(-Math.abs(z*A+y*B)*7);
- put(x,y,z,r*(1+edge),x<-.65?1:0,.16+.69*edge,true)
+ let h=jitter()*2,q=rand()*tau,l=sqrt(1-h*h),f=.73+.27*rand();
+ point(x+a*l*cos(q)*f,y+b*h*f,z+d*l*sin(q)*f,r*(.6+.65*rand()),c,k,.65+.44*rand())
  }
- for(let j=0;j<2;j++)for(let i=0;i<520;i++){
- let q=i*tau/520,a=q*11+t*.32,b=q*46+j*PI;
- put(1.13*cos(q)+.13*sin(a),.23*sin(q)+.16*cos(a)+.045*sin(b),.23*sin(a)+.045*cos(b),.013,j?3:2,.91,true)
- }
- for(let i=0;i<115;i++){
- let [x,y,z]=cloud[i];put(1.29*x,.47*y,.47*z,.025+.012*sin(i),i%4?0:2,.86)
- }
- }
- function lobe(x,y,z,sx,sy,sz,col){
- for(let i=0;i<170;i++){
- let [a,b,d,r]=cloud[i],q=.16*sin(t*.63)+px;
- bead(x+sx*(a*cos(q)-d*sin(q)),y+sy*b,z+sz*(d*cos(q)+a*sin(q)),r*1.1,i%7?col:5)
- }
- }
- if(n===0)cell(0,0,.91+.028*sin(t*.55),1,8000);
- if(n===5){cell(-1.23,-.88,.43,.48,1700);cell(1.15,.88,.48,.56,1800);cell(0,0,.81,1,5600)}
- if(n===1||n===3){
- const f=n===3?1:0,x=-.9*f,y=.47*f;
- for(let i=0;i<100;i++){
- let a=(i-t*3%1)*.042-2;
- bead(a+x,y+.31+.12*sin(4*a),.03*cos(a*3),.038,1,Math.min(1,(100-i)/10,i/10))
- }
- lobe(x,y-.16,-.25,.84,.52,.35,3);lobe(x,y+.62,-.11,.66,.29,.33,1);
- for(let j=0;j<3;j++){
- let p=(j+t*.62)%3;
- for(let i=0;i<26;i++)bead(x+(.98-p*.57)+Math.max(0,i-17)*.027,y+.28-i*.034,.29+.04*sin(i),.031,0,Math.min(1,p,3-p))
- }
- for(let i=0;i<88;i++){
- let a=i/88,b=.5+.5*sin(t*.86),q=a*29+t*.55;
- bead(x+.19*sin(q)+a*(f?2.12:.45),y-.41-a*(f?.94:1.04)+f*b*.38*cos(q*.57),.22+.2*cos(q),.052,2)
- }
- }
- if(n===4){
- for(let j=-5;j<=5;j++)for(let i=-14;i<=14;i++)for(let d of [-1,1]){
- let x=i*.14,z=j*.13,y=.26+d*.3+.09*sin(x*3+t+z)+z*.26;
- bead(x,y,z,.066,0,.84);
- for(let k=1;k<=5;k++)bead(x+.02*sin(k+t+x),y-d*k*.05,z,.026,5,.62)
- }
- for(let i=0;i<9;i++){
- let a=i*tau/9+t*.24,r=.51+.09*sin(t*.74);
- for(let j=0;j<24;j++)bead(r*cos(a)+.05*sin(j),.59-j*.05,r*sin(a)+.05*cos(j),.079,i%3?3:2)
- }
- lobe(0,-.7,0,.69,.34,.47,3)
- }
- points.sort((a,b)=>a[2]-b[2]);
- for(const [x,y,z,r,col,alpha,flat] of points){
- ctx.globalAlpha=alpha*(n===4?Math.max(0,Math.min(1,(1.98-Math.abs(x))*2)):1);
- if(flat){ctx.fillStyle=colors[col];ctx.beginPath();ctx.arc(x,y,r,0,tau);ctx.fill()}
- else ctx.drawImage(sprites[col],x-r,y-r,2*r,2*r)
- }
- ctx.restore()
 }
-function resize(){
- let d=Math.min(devicePixelRatio,1.7);w=c.width=c.clientWidth*d;h=c.height=c.clientHeight*d;scrollScene();draw()
+// Two asymmetric subunits built from lobes, with an open decoding cleft.
+for(let side of [-1,1]){
+ for(let i=0;i<42;i++){
+ let q=2.4*i,h=i/21-1,l=sqrt(1-h*h);
+ let x=.83*l*cos(q),y=side*(side>0?.66+.48*h:.53+.28*h),z=.49*l*sin(q)-.21;
+ if(z>.01&&Math.abs(x)<.57&&side>0)y+=.28;
+ cluster(x,y,z,.19+rand()*.16,.17+rand()*.14,.21,105,side>0?(i%4?2:9):(i%3?7:0),.061)
+ }
 }
+for(let i=-650;i<=650;i++){
+ let x=i*.009,y=-.135+.15*sin(x*2),z=.32+.12*cos(x*2);
+ point(x,y,z,.048,6);
+ if(i%8===0)point(x,y+.06,z,.04,5)
+}
+for(let j=0;j<3;j++)for(let i=0;i<180;i++){
+ let u=i/179,q=u*26,x=(j-1)*.52+.08*cos(q)+.42*Math.max(0,u-.55)*2,y=-.09+Math.min(u,.55)*1.24+.07*sin(q),z=.55+.085*sin(q);
+ point(x,y,z,.045,j===1?4:0,3+j);
+ point(x-.13*cos(q),y-.12*sin(q),z-.11*sin(q),.036,j===1?5:7,3+j)
+}
+// The chain remains in the same world coordinates throughout the flight.
+for(let i=0;i<1200;i++){
+ let u=i/1200,q=u*89,s=.12+.23*sin(PI*u)**2;
+ point(.24+.44*sin(9*u)+s*cos(q)+1.08*u,1.05+6.84*u+.13*sin(q*.47),s*sin(q)+.23*cos(10*u),.067+rand()*.03,i%9<3?5:4,2)
+}
+for(let i=-49;i<=49;i++)for(let j=-23;j<=23;j++){
+ let x=i*.165,z=j*.165,y=sqrt(64-z*z);
+ if((x-1.6)**2+z*z<.76)continue;
+ for(let side of [-1,1]){
+ point(x,y+side*.31,z,.088,side>0?0:1,6);
+ for(let m=1;m<=3;m++)point(x+.02*sin(m+i),y+side*(.31-m*.08),z,.043,7,6,.68)
+ }
+}
+for(let j=0;j<10;j++){
+ let p=tau*j/10,x=1.6+.71*cos(p),z=.71*sin(p);
+ for(let i=0;i<150;i++){
+ let a=i*.23;point(x+.108*cos(a),8.36-i*.008,z+.108*sin(a),.073,j%3?9:4,6)
+ }
+ cluster(x,7.14,z,.27,.39,.24,150,j%3?3:9,.069,6)
+}
+for(let i=0;i<1100;i++){
+ let x=jitter()*29,y=jitter()*13,z=jitter()*12;
+ if(y*y+z*z>40||Math.abs(x)<2.6&&z> -1.5)continue;
+ cluster(x,y,z,.18,.16,.135,17,i%6?1:4,.084,7)
+}
+for(let i=0;i<8400;i++){
+ let a=i*tau/8400,b=a*17,d=a*131;
+ point(10*cos(a)+1.8*sin(b)+.26*sin(d),2.3*sin(a)+1.6*cos(b)+.26*cos(d)-1.4,-2+1.5*sin(b)+.3*sin(d),.1,4,0,.91);
+ point(10*cos(a)+1.8*sin(b)-.26*sin(d),2.3*sin(a)+1.6*cos(b)-.26*cos(d)-1.4,-2+1.5*sin(b)-.3*sin(d),.104,9)
+}
+for(let i=0;i<2300;i++)point(jitter()*45,jitter()*31,jitter()*19,.009+rand()**3*.066,i%8?2:5,7);
+const solid=data.length/8;
+for(let i=0;i<67000;i++){
+ let x=36*jitter(),a=tau*rand(),r=sqrt(64-Math.max(0,Math.abs(x)-10)**2);
+ point(x,r*cos(a),r*sin(a),.043+rand()*.103,x< -8?2:0,1,.65+rand()*.4)
+}
+const vertices=new Float32Array(data);data=null;
+let prog;
+function init(){
+ prog=gl.createProgram();
+ function shader(type,src){
+ const s=gl.createShader(type);gl.shaderSource(s,src);gl.compileShader(s);
+ if(!gl.getShaderParameter(s,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(s));
+ gl.attachShader(prog,s)
+ }
+ shader(gl.VERTEX_SHADER,`
+ attribute vec4 pos,ink;
+ uniform vec4 cam,rot;
+ uniform vec2 size;
+ varying vec4 tint;
+ varying float blur;
+ void main(){
+ vec3 p=pos.xyz;
+ float k=ink.a,t=cam.w,d=cam.z;
+ if(k==2.)p.xz+=.07*vec2(sin(p.y*4.+t),cos(p.y*4.+t));
+ if(k>=3.&&k<=5.){float a=t*1.5+k*2.094;p.xy+=vec2(.12*sin(a),.16*cos(a));if(k==5.)p.x+=.45*(1.+cos(a));}
+ if(k==6.)p.y+=.053*sin(t*1.5+p.x*2.+p.z);
+ if(k==7.)p.xy+=.19*vec2(sin(t+p.z),cos(t+p.x));
+ vec3 n=normalize(p-vec3(clamp(p.x,-10.,10.),0.,0.));
+ p.xy-=cam.xy;
+ mat2 yaw=mat2(cos(rot.x),sin(rot.x),-sin(rot.x),cos(rot.x));
+ p.xz=yaw*p.xz;n.xz=yaw*n.xz;
+ mat2 pitch=mat2(cos(rot.y),sin(rot.y),-sin(rot.y),cos(rot.y));
+ p.yz=pitch*p.yz;n.yz=pitch*n.yz;
+ p.xy=mat2(cos(rot.z),sin(rot.z),-sin(rot.z),cos(rot.z))*p.xy;
+ float depth=d-p.z;
+ float focal=min(size.x*.94,size.y*1.23);
+ gl_Position=vec4(p.xy*2.*focal/size,depth-.15,depth);
+ float fade=smoothstep(.22,.62,depth/d);
+ float radius=pos.w*focal/max(depth,.1);
+ blur=smoothstep(.13,.74,abs(p.z)/d);
+ if(k==1.){
+ float edge=pow(1.-abs(n.z),3.);
+ fade*=smoothstep(10.,28.,d)*(.038+.29*edge);
+ radius*=1.24;
+ }else if(k==6.)fade*=(1.-smoothstep(8.,22.,d))*(1.-smoothstep(4.,8.,abs(pos.x)))*(1.-smoothstep(2.6,3.8,abs(pos.z)));
+ if(k==7.)fade*=.65;
+ gl_PointSize=clamp(2.*radius+blur*3.,1.,104.);
+ tint=vec4(ink.rgb*mix(.32,1.,smoothstep(-.63,.18,p.z/d)),fade);
+ if(fade<.005)gl_Position=vec4(3.,3.,3.,1.);
+ }`);
+ shader(gl.FRAGMENT_SHADER,`
+ precision mediump float;
+ varying vec4 tint;varying float blur;
+ void main(){
+ vec2 uv=gl_PointCoord*2.-1.;float r=dot(uv,uv);
+ if(r>.98)discard;
+ vec3 n=vec3(uv,sqrt(1.-r));
+ float diffuse=max(0.,dot(n,vec3(-.44,-.64,.63)));
+ float spec=pow(max(0.,dot(n,vec3(-.25,-.36,.898))),18.);
+ vec3 col=tint.rgb*(.43+.68*diffuse)+.23*spec+.14*r*r*vec3(.39,.73,1.);
+ gl_FragColor=vec4(col,tint.a*(1.-smoothstep(.76-.75*blur,1.,r))*(1.-.72*blur));
+ }`);
+ gl.linkProgram(prog);if(!gl.getProgramParameter(prog,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(prog));
+ gl.useProgram(prog);gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,vertices,gl.STATIC_DRAW);
+ ['pos','ink'].forEach((a,i)=>{let l=gl.getAttribLocation(prog,a);gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,4,gl.FLOAT,false,32,i*16)});
+ gl.enable(gl.BLEND);gl.blendFuncSeparate(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA,gl.ONE,gl.ONE_MINUS_SRC_ALPHA);gl.enable(gl.DEPTH_TEST)
+}
+if(gl)init();
+const path=[
+ [0,0,0,50,-.37,.03,.38],[4,0,.4,39,-.13,.09,.26],[9,0,.15,9,.23,.05,.06],
+ [13,.1,.14,3.8,.33,.06,-.12],[17,.34,.46,2.52,-.17,.17,-.22],
+ [21,.51,1.93,3.9,-.47,.16,-.32],[25,.91,4.62,3.24,.15,-.06,-.4],
+ [29,1.56,7.03,4.81,.49,-.41,-.23],[33,1.54,7.02,6.12,.03,-.21,.12],
+ [37,.5,3.65,19,-.45,.17,.3],[42,0,0,50,-.37,.03,.38]
+];
+function camera(t){
+ let i=0;while(i<path.length-2&&t>path[i+1][0])i++;
+ let b=path[i],a=path[Math.max(0,i-1)],c=path[i+1],d=path[Math.min(path.length-1,i+2)],u=(t-b[0])/(c[0]-b[0]);
+ return b.map((_,j)=>{
+ const f=v=>j===3?Math.log(v[j]):v[j];
+ let m=i?(f(c)-f(a))*.46:0,l=i<path.length-2?(f(d)-f(b))*.46:0;
+ let v=f(b)+(f(c)-f(b))*u*u*(3-2*u)+u*(1-u)*((1-u)*m-u*l);
+ return j===3?exp(v):v
+ }).slice(1)
+}
+let t=0,last=0,visible=true,paused=motion.matches,drag=false;
+function render(){
+ let [x,y,d,a,b,z]=camera(t),w=canvas.width,h=canvas.height,phase=t*tau/42;
+ if(gl){
+ gl.viewport(0,0,w,h);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+ gl.uniform4f(gl.getUniformLocation(prog,'cam'),x,y,d,phase*6);
+ gl.uniform4f(gl.getUniformLocation(prog,'rot'),a,b,z,0);
+ gl.uniform2f(gl.getUniformLocation(prog,'size'),w,h);
+ gl.drawArrays(gl.POINTS,0,solid);
+ if(d>10){gl.depthMask(false);gl.blendFuncSeparate(gl.SRC_ALPHA,gl.ONE,gl.ONE,gl.ONE_MINUS_SRC_ALPHA);gl.drawArrays(gl.POINTS,solid,vertices.length/8-solid);gl.depthMask(true);gl.blendFuncSeparate(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA,gl.ONE,gl.ONE_MINUS_SRC_ALPHA)}
+ }else{
+ const g=canvas.getContext('2d');g.clearRect(0,0,w,h);g.save();g.translate(w/2,h/2);g.rotate(-z);
+ for(let i=0;i<vertices.length;i+=24){
+ let u=vertices[i]-x,v=vertices[i+1]-y,q=vertices[i+2],k=vertices[i+7],depth=d-q*cos(a)-u*sin(a);
+ if(depth<d*.45||k===1&&d<14)continue;
+ let f=Math.min(w*.99,h*1.23)/depth,r=vertices[i+3]*f;
+ g.fillStyle='rgba('+[4,5,6].map(j=>Math.floor(vertices[i+j]*240)).join(',')+','+(k===1?.22:.78)+')';
+ g.beginPath();g.arc((u*cos(a)-q*sin(a))*f,-v*f,r,0,tau);g.fill()
+ }g.restore()
+ }
+ bar.value=Math.round(t*100);$('.track time').textContent='0:'+String(Math.floor(t)).padStart(2,'0')+' / 0:42';
+ $('.scene small').textContent=(t<7?'Bacterial cell':t<14?'Ribosome · mRNA':t<19?'tRNA · decoding':t<27?'Nascent chain':t<36?'Membrane proteostasis':'Cellular adaptation')+'　/　Schematic'
+}
+function resize(){const s=Math.min(devicePixelRatio,1.65,1500/canvas.clientWidth);canvas.width=canvas.clientWidth*s;canvas.height=canvas.clientHeight*s;render()}
+function controls(){btn.textContent=paused?'▶':'❚❚';btn.ariaLabel=paused?'Play animation':'Pause animation'}
+btn.onclick=()=>{paused=!paused;controls()};
+bar.oninput=()=>{t=bar.value/100;render()};
+bar.onpointerdown=()=>drag=true;window.addEventListener('pointerup',()=>drag=false);window.addEventListener('pointercancel',()=>drag=false);
+motion.onchange=()=>{paused=motion.matches;controls()};
+new IntersectionObserver(([e])=>visible=e.isIntersecting).observe(canvas);
 function frame(now){
- if(view&&!paused&&now-last>39){
- t+=Math.min(.08,(now-last)/1000);last=now;px+=(mx-px)*.09;py+=(my-py)*.09;draw()
- }
+ if(!visible||paused||drag||document.hidden)last=now;
+ else if(now-last>32){t=(t+Math.min(.5,(now-last)/1000))%42;last=now;render()}
  requestAnimationFrame(frame)
 }
-new IntersectionObserver(([e])=>{view=e.isIntersecting;art.classList.toggle('paused',paused||!view)}).observe($('.cinema'));
-root.onpointermove=e=>{mx=(e.clientX/innerWidth-.5)*.57;my=(e.clientY/innerHeight-.5)*.34};
-addEventListener('scroll',scrollScene,{passive:true});addEventListener('resize',resize);
-playback();resize();requestAnimationFrame(frame)
+canvas.onwebglcontextlost=e=>e.preventDefault();canvas.onwebglcontextrestored=()=>{init();render()};
+controls();resize();addEventListener('resize',resize);requestAnimationFrame(frame)
 })();
 
 const navItems=[...document.querySelectorAll('.nav-links a')];
