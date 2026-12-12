@@ -1284,6 +1284,18 @@ section{scroll-margin-top:60px}
 #network-paper{color:var(--mint);margin-top:22px;font-size:14px;text-underline-offset:4px}
 .collab-detail h3{margin-top:24px}
 @media(max-width:600px){.places{grid-template-columns:1fr 1fr}.collab-map,.collab-detail{min-height:0}.collab-shell{min-height:0}.collab-detail{padding:18px}.collab-detail h3{margin-top:10px}.collab-detail p{font-size:14px;margin-bottom:8px}.collab-place{margin-bottom:10px}}
+</style><style>
+#atomic{position:absolute;inset:0;pointer-events:none;z-index:5}
+#lensSwitch{position:absolute;right:3%;top:3%;border:1px solid #89e8da88;background:#071929ed;color:#aff5e7;font:600 13px system-ui;padding:10px 15px;border-radius:22px;cursor:pointer;pointer-events:auto;z-index:2}
+#atomBody{display:none}
+#atomic.open{background:radial-gradient(ellipse,#163346,#071525 72%);border-radius:20px;pointer-events:auto}
+#atomic.open #atomBody{display:flex;position:absolute;inset:15% 2% 5%;align-items:center;justify-content:center;flex-direction:column;gap:4px;font:13px system-ui;color:#d9eef4}
+#atomName{color:#97ecdf;letter-spacing:.07em}
+#localView{width:100%;height:auto;max-height:70%;object-fit:contain;touch-action:pan-y;cursor:grab}
+#atomic .gesture{position:static;background:none;border:0;color:#a6bad1;font:11px system-ui;padding:0}
+.scene:has(#atomic.open) .bond,.scene:has(#atomic.open)>small{visibility:hidden}
+@media(min-width:1050px) and (min-height:730px){#atomic:not(.open) #atomBody{position:absolute;display:flex;align-items:center;flex-direction:column;bottom:2%;left:-90%;width:48%;color:#96b9cb;font:11px system-ui;pointer-events:auto;background:#081729e6;border:1px solid #9adbff33;border-radius:12px;padding:8px}#atomic:not(.open) .gesture{display:none}#atomic:not(.open) #localView{height:clamp(72px,13vh,124px)}.stage:has(#atomic:not([hidden])) .story{transform:translateY(-9vh)}}
+@media(max-height:700px){#atomic.open #atomBody{inset:19% 1% 2%;font-size:11px}#atomic.open #localView{max-height:60%}}
 </style></head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -1325,7 +1337,7 @@ section{scroll-margin-top:60px}
 .track button[aria-current=true],.track button:hover,.track a,.track button[aria-current=true] span{color:#88f5de}
 .track button[aria-current=true]:before{content:'';position:absolute;top:-17px;left:0;width:95%;height:2px;background:#88f5de;box-shadow:0 0 12px #61f5dc}
 .track .toggle{border:1px solid #8cecdf55;border-radius:50%;width:40px;height:40px;padding:0}
-.scene small{position:absolute;bottom:3%;right:2%;color:#96b3cb;font:10px monospace;letter-spacing:.1em}
+.scene > small{position:absolute;bottom:3%;right:2%;color:#96b3cb;font:10px monospace;letter-spacing:.1em}
 @media(min-width:950px){#research .focus-grid{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:900px){.track button span{display:block}.track button[aria-current=true]:before{top:-10px}}
 @media(max-width:760px){
@@ -1334,7 +1346,7 @@ section{scroll-margin-top:60px}
 .story p{font-size:clamp(14px,1.9svh,17px);line-height:1.45}
 .story .eyebrow{font-size:9px}
 .scene .hero-art{width:min(88%,39svh);max-height:100%}
-.scene small{font-size:8px;bottom:1%}
+.scene > small{font-size:8px;bottom:1%}
 .track{height:60px;gap:5px}
 .track button b{display:none}.track button span{margin:0;text-align:center;font-size:13px}
 .track button[aria-current=true]:before{top:-11px}
@@ -1350,11 +1362,11 @@ section{scroll-margin-top:60px}
 .track input{flex:1;min-width:40px;height:3px;accent-color:#98f1dd;cursor:pointer}
 .track time,.track label{font:11px monospace;letter-spacing:.11em;color:#a8c9da}
 .track .toggle{font-size:12px}
-.scene small{font-size:11px;color:#bfdfec;background:#061322aa;padding:7px;letter-spacing:.09em;border-radius:4px}
-@media(max-width:760px){#life{width:112%;left:-6%;mask-image:linear-gradient(transparent,#000 10%,#000 91%,transparent)}.track label{display:none}.track{gap:10px}.scene small{font-size:9px}}
-.scene small{font:13px/1.5 system-ui;letter-spacing:0;right:0;bottom:0;padding:8px 14px;background:linear-gradient(100deg,#051324e6,#051324bb);border-left:2px solid currentColor;backdrop-filter:blur(8px)}
-.scene small b{display:block;font:600 16px/1.6 system-ui;color:#fff}
-@media(max-width:760px){.scene small{font-size:11px;padding:4px 8px}.scene small b{font-size:13px}}
+.scene > small{font-size:11px;color:#bfdfec;background:#061322aa;padding:7px;letter-spacing:.09em;border-radius:4px}
+@media(max-width:760px){#life{width:112%;left:-6%;mask-image:linear-gradient(transparent,#000 10%,#000 91%,transparent)}.track label{display:none}.track{gap:10px}.scene > small{font-size:9px}}
+.scene > small{font:13px/1.5 system-ui;letter-spacing:0;right:0;bottom:0;padding:8px 14px;background:linear-gradient(100deg,#051324e6,#051324bb);border-left:2px solid currentColor;backdrop-filter:blur(8px)}
+.scene > small b{display:block;font:600 16px/1.6 system-ui;color:#fff}
+@media(max-width:760px){.scene > small{font-size:11px;padding:4px 8px}.scene > small b{font-size:13px}}
 
 .story .plate{pointer-events:auto;color:#bed3e3;max-width:510px}
 .plate h2{font:400 clamp(36px,4.1vw,64px)/1.07 Georgia;letter-spacing:-.04em;margin:19px 0}
@@ -1370,7 +1382,7 @@ section{scroll-margin-top:60px}
 .evidence details{border-bottom:1px solid var(--line)}
 .evidence p{font-size:15px;line-height:1.55}
 .evidence button{color:#92e6d5;border:1px solid var(--line);border-radius:24px;padding:8px 14px;background:none;cursor:pointer;margin-bottom:16px}
-.scene small{pointer-events:none}
+.scene > small{pointer-events:none}
 @media(max-width:760px){.evidence{display:block}.plate h2{margin:8px 0;font-size:clamp(24px,4svh,32px)}.plate p{font-size:13px;line-height:1.35}.readout{margin:8px 0;font-size:13px}.plate footer{margin:7px 0;font-size:11px}.story .plate{height:clamp(205px,31svh,285px)}.stage{padding-top:2svh}}
 @media print{.plate,.evidence button{display:none!important}.intro{display:block!important}}
 @media(max-width:760px){.story .intro{height:clamp(205px,31svh,285px)}.story .intro h1{font-size:min(10.6vw,5.55svh)}.story .intro p{font-size:clamp(13px,1.8svh,16px)}}
@@ -1383,7 +1395,7 @@ section{scroll-margin-top:60px}
 <div class="eyebrow">Xibing Xu, PhD · Molecular microbiologist</div>
 <div class="intro"><h1>The Molecular<br>Logic of <i>Bacterial<br>Survival</i></h1>
 <p>I study how bacteria control the proteins they make, keep them functional and adapt to changing conditions.</p></div><div class="plate" hidden></div>
-</div><div class="scene"><canvas id="life" aria-label="A continuous journey inside a bacterium, from translation to membrane protein quality control"></canvas><span class="bond" hidden></span><small>Bacterial cell · schematic</small></div></div>
+</div><div class="scene"><canvas id="life" aria-label="A continuous journey inside a bacterium, from translation to membrane protein quality control"></canvas><div id="atomic" hidden><button type="button" aria-pressed="false" id="lensSwitch">Atomic view</button><div id="atomBody"><b id="atomName"></b><canvas width="820" height="460" id="localView" aria-label="Two RNA residues from 7NBU. Drag horizontally to rotate around the highlighted bond."></canvas><div id="atomState"></div><span class="gesture">Drag to rotate</span></div></div><span class="bond" hidden></span><small>Bacterial cell · schematic</small></div></div>
 <div class="wrap track" aria-label="Animation playback"><button class="toggle" aria-label="Pause animation">❚❚</button><label for="seek">PDB STRUCTURES · ANIMATED MODEL</label><input id="seek" aria-label="Animation timeline" type="range" min="0" max="5800" value="0"><time>0:00 / 0:58</time><a href="#research">Research ↓</a></div>
 </div></header>
 <aside class="wrap evidence" aria-label="Scientific notes">
@@ -1395,7 +1407,7 @@ section{scroll-margin-top:60px}
 <p><b>MenT3</b>　<a target="_blank" rel="noreferrer" href="https://www.rcsb.org/structure/6Y5U">6Y5U ↗</a> A · <b>tRNA<sup>Ser</sup></b>　<a target="_blank" rel="noreferrer" href="https://www.rcsb.org/structure/8P7D">8P7D ↗</a> R. The serine tRNA is a cross-species template from <i>Trichoplusia ni</i>. Coordinates end at C74. A pale connector represents modeled C75 and A76 before the gold extension.</p>
 <p><b>SagAbiEii</b>　<a target="_blank" rel="noreferrer" href="https://www.rcsb.org/structure/9HLO">9HLO ↗</a> B · <b>tRNA<sup>Leu</sup></b>　<a target="_blank" rel="noreferrer" href="https://www.rcsb.org/structure/1WZ2">1WZ2 ↗</a> C. An archaeal leucine tRNA provides the fold. The illustrated branch marks the loop region only.</p>
 <p><b>16S rRNA</b>　The 3′ tail is chain A of 7NBU. Rings are projected from the midpoints of the O3′–P bonds. Neither RelE1 nor RelS is present in the deposited complex. Their sites are sequence-based annotations, not observed binding poses.</p>
-<p>Coordinates are quantized for browser display. Substrate close-ups are enlarged. The cell, membrane, nascent chain and membrane assemblies are schematic.</p>
+<p>During the cleavage close-ups, choose Atomic view to rotate two adjacent nucleotides around the O3′–P axis. The local view uses deposited non-hydrogen atoms. Bond lines indicate connectivity only. Fragment movement is schematic. Coordinates are quantized for browser display. Substrate close-ups are enlarged. The cell, membrane, nascent chain and membrane assemblies are schematic.</p>
 <button data-at="7.5">Replay the ribosome view</button></details>
 <details><summary>01　MenT3 and the acceptor end of tRNA</summary>
 <p>In <i>M. tuberculosis</i>, MenT3 preferentially extends serine tRNAs. The film shows one mature substrate and three added cytidines. Extension lengths vary. The altered terminus prevents normal charging by seryl-tRNA synthetase.</p>
@@ -2020,11 +2032,54 @@ function camera(t){
  }).slice(1)
 }
 document.querySelectorAll('[data-at]').forEach(button=>button.onclick=()=>{t=Number(button.dataset.at);paused=false;last=performance.now();controls();document.querySelector('#top').scrollIntoView({behavior:'instant'});resize()});
+const models=[{"chain": "X", "seq": "31", "atoms": [[0, "P", -2.699, 3.918, -2.885], [0, "O", -3.533, 5.133, -2.956], [0, "O", -1.31, 4.023, -2.382], [0, "O", -3.469, 2.838, -2.006], [0, "C", -3.232, 2.73, -0.605], [0, "C", -2.781, 1.341, -0.218], [0, "O", -3.806, 0.384, -0.594], [0, "C", -1.497, 0.867, -0.884], [0, "O", -0.801, -0.0, -0.0], [0, "C", -2.007, 0.074, -2.079], [0, "O", -1.109, -0.905, -2.558], [0, "C", -3.283, -0.55, -1.519], [0, "N", -4.319, -0.765, -2.534], [0, "C", -4.409, -1.973, -3.228], [0, "O", -3.599, -2.883, -2.987], [0, "N", -5.39, -2.117, -4.151], [0, "C", -6.246, -1.12, -4.384], [0, "N", -7.197, -1.298, -5.3], [0, "C", -6.172, 0.116, -3.689], [0, "C", -5.203, 0.244, -2.78], [1, "P", 0.801, 0.0, 0.0], [1, "O", 1.259, 0.698, 1.228], [1, "O", 1.25, 0.484, -1.331], [1, "O", 1.177, -1.54, 0.126], [1, "C", 2.093, -1.984, 1.12], [1, "C", 3.185, -2.819, 0.509], [1, "O", 3.555, -2.235, -0.763], [1, "C", 4.467, -2.907, 1.324], [1, "O", 5.115, -4.149, 1.052], [1, "C", 5.3, -1.767, 0.749], [1, "O", 6.693, -1.928, 0.914], [1, "C", 4.9, -1.801, -0.727], [1, "N", 4.93, -0.493, -1.379], [1, "C", 4.741, 0.728, -0.791], [1, "N", 4.798, 1.727, -1.634], [1, "C", 5.025, 1.121, -2.861], [1, "C", 5.187, 1.636, -4.16], [1, "N", 5.139, 2.939, -4.451], [1, "N", 5.398, 0.752, -5.163], [1, "C", 5.446, -0.554, -4.877], [1, "N", 5.31, -1.156, -3.697], [1, "C", 5.099, -0.252, -2.721]], "cut": [8, 20], "edges": [[0, 1], [0, 2], [0, 3], [3, 4], [4, 5], [5, 6], [5, 7], [6, 11], [7, 8], [7, 9], [8, 20], [9, 10], [9, 11], [11, 12], [12, 13], [12, 19], [13, 14], [13, 15], [15, 16], [16, 17], [16, 18], [18, 19], [20, 21], [20, 22], [20, 23], [23, 24], [24, 25], [25, 26], [25, 27], [26, 31], [27, 28], [27, 29], [29, 30], [29, 31], [31, 32], [32, 33], [32, 41], [33, 34], [34, 35], [35, 36], [35, 41], [36, 37], [36, 38], [38, 39], [39, 40], [40, 41]]}, {"chain": "A", "seq": "1533", "atoms": [[0, "P", 0.32, 3.369, 4.558], [0, "O", 1.318, 2.584, 5.327], [0, "O", 0.755, 4.444, 3.635], [0, "O", -0.591, 2.353, 3.744], [0, "C", -0.45, 2.226, 2.342], [0, "C", -1.631, 1.517, 1.737], [0, "O", -2.801, 2.372, 1.831], [0, "C", -1.522, 1.195, 0.255], [0, "O", -0.804, 0.0, 0.0], [0, "C", -2.977, 1.13, -0.176], [0, "O", -3.556, -0.096, 0.241], [0, "C", -3.585, 2.249, 0.665], [0, "N", -3.566, 3.551, -0.039], [0, "C", -4.488, 3.801, -1.055], [0, "O", -5.31, 2.924, -1.362], [0, "N", -4.458, 5.0, -1.683], [0, "C", -3.561, 5.924, -1.329], [0, "N", -3.569, 7.09, -1.978], [0, "C", -2.613, 5.699, -0.297], [0, "C", -2.655, 4.51, 0.314], [1, "P", 0.804, 0.0, 0.0], [1, "O", 1.264, 1.374, -0.322], [1, "O", 1.273, -1.143, -0.826], [1, "O", 1.188, -0.288, 1.52], [1, "C", 1.246, -1.617, 2.025], [1, "C", -0.127, -2.226, 2.168], [1, "O", 0.001, -3.672, 2.263], [1, "C", -0.925, -1.793, 3.398], [1, "O", -2.314, -1.813, 3.062], [1, "C", -0.623, -2.914, 4.386], [1, "O", -1.567, -3.063, 5.425], [1, "C", -0.599, -4.123, 3.461], [1, "N", 0.178, -5.255, 3.964], [1, "C", 1.012, -5.3, 5.052], [1, "N", 1.563, -6.474, 5.24], [1, "C", 1.057, -7.248, 4.206], [1, "C", 1.253, -8.589, 3.844], [1, "N", 2.048, -9.426, 4.512], [1, "N", 0.595, -9.046, 2.756], [1, "C", -0.204, -8.21, 2.08], [1, "N", -0.467, -6.932, 2.326], [1, "C", 0.202, -6.51, 3.412]], "cut": [8, 20], "edges": [[0, 1], [0, 2], [0, 3], [3, 4], [4, 5], [5, 6], [5, 7], [6, 11], [7, 8], [7, 9], [8, 20], [9, 10], [9, 11], [11, 12], [12, 13], [12, 19], [13, 14], [13, 15], [15, 16], [16, 17], [16, 18], [18, 19], [20, 21], [20, 22], [20, 23], [23, 24], [24, 25], [25, 26], [25, 27], [26, 31], [27, 28], [27, 29], [29, 30], [29, 31], [31, 32], [32, 33], [32, 41], [33, 34], [34, 35], [35, 36], [35, 41], [36, 37], [36, 38], [38, 39], [39, 40], [40, 41]]}, {"chain": "A", "seq": "1536", "atoms": [[0, "P", 0.714, -3.034, 4.372], [0, "O", 1.988, -2.362, 4.01], [0, "O", 0.528, -3.52, 5.76], [0, "O", -0.484, -2.043, 4.038], [0, "C", -0.331, -1.027, 3.062], [0, "C", -1.529, -0.938, 2.149], [0, "O", -2.729, -0.769, 2.945], [0, "C", -1.541, 0.245, 1.188], [0, "O", -0.805, 0.0, 0.0], [0, "C", -3.03, 0.464, 0.935], [0, "O", -3.516, -0.455, -0.032], [0, "C", -3.633, 0.093, 2.29], [0, "N", -3.877, 1.274, 3.154], [0, "C", -5.099, 1.938, 3.037], [0, "O", -5.922, 1.522, 2.209], [0, "N", -5.353, 3.011, 3.82], [0, "C", -4.444, 3.425, 4.698], [0, "N", -4.742, 4.488, 5.446], [0, "C", -3.189, 2.765, 4.844], [0, "C", -2.95, 1.705, 4.062], [1, "P", 0.805, 0.0, 0.0], [1, "O", 1.247, -1.403, -0.187], [1, "O", 1.312, 0.775, 1.158], [1, "O", 1.185, 0.812, -1.316], [1, "C", 2.531, 1.168, -1.589], [1, "C", 2.703, 2.665, -1.659], [1, "O", 1.407, 3.308, -1.689], [1, "C", 3.407, 3.312, -0.48], [1, "O", 4.817, 3.201, -0.567], [1, "C", 2.905, 4.75, -0.534], [1, "O", 3.633, 5.498, -1.495], [1, "C", 1.479, 4.568, -1.056], [1, "N", 0.449, 4.639, 0.007], [1, "C", -0.404, 5.727, -0.04], [1, "O", -0.328, 6.59, -0.9], [1, "N", -1.358, 5.766, 0.944], [1, "C", -1.539, 4.851, 1.956], [1, "O", -2.444, 5.03, 2.769], [1, "C", -0.619, 3.757, 1.943], [1, "C", 0.321, 3.689, 0.993]], "cut": [8, 20], "edges": [[0, 1], [0, 2], [0, 3], [3, 4], [4, 5], [5, 6], [5, 7], [6, 11], [7, 8], [7, 9], [8, 20], [9, 10], [9, 11], [11, 12], [12, 13], [12, 19], [13, 14], [13, 15], [15, 16], [16, 17], [16, 18], [18, 19], [20, 21], [20, 22], [20, 23], [23, 24], [24, 25], [25, 26], [25, 27], [26, 31], [27, 28], [27, 29], [29, 30], [29, 31], [31, 32], [32, 33], [32, 39], [33, 34], [33, 35], [35, 36], [36, 37], [36, 38], [38, 39]]}];
+const lens=$('#atomic'),micro=$('#localView'),ctx=micro.getContext('2d'),switcher=$('#lensSwitch');
+let expanded=false,angle=0,grab=null;
+switcher.onclick=()=>{expanded=!expanded;lens.classList.toggle('open',expanded);switcher.textContent=expanded?'Back to ribbon':'Atomic view';switcher.setAttribute('aria-pressed',expanded);render()};
+micro.onpointerdown=e=>{grab=e.clientX;micro.setPointerCapture(e.pointerId)};
+micro.onpointermove=e=>{if(grab!==null){angle+=(e.clientX-grab)*.015;grab=e.clientX;render()}};
+micro.onpointerup=micro.onpointercancel=()=>grab=null;
+function atomicView(t){
+ const j=t<27.5?0:t<30.85?1:2;
+ lens.hidden=t<21.4||t>=34;
+ if(lens.hidden){if(expanded){expanded=false;lens.classList.remove('open');switcher.textContent='Atomic view';switcher.setAttribute('aria-pressed','false')}return}
+ const {atoms,edges,chain,seq,cut}=models[j], start=[23.8,29,31.87][j];
+ let f=Math.max(0,Math.min(1,(t-start)/[2.1,1.28,1.28][j]));f=f*f*(3-2*f);
+ const turn=angle+(paused||motion.matches?0:.18*sin((t-start)*1.5));
+ const pts=atoms.map(([k,e,x,y,z])=>[x+(k?1:-1)*f*1.65,y*cos(turn)-z*sin(turn),z*cos(turn)+y*sin(turn),e]);
+ const W=micro.width,H=micro.height;
+ const scale=Math.min((W-100)/(2*Math.max(...pts.map(p=>Math.abs(p[0])))),(H-88)/(2*Math.max(...pts.map(p=>Math.abs(p[1])))));
+ ctx.clearRect(0,0,W,H);ctx.save();ctx.translate(W/2,H/2);
+ const colors={O:'#ff7a66',P:'#ffd36a',N:'#7caaff',C:'#b8d4de'};
+ const ordered=[];
+ for(const [a,b] of edges){
+ const hot=a===cut[0]&&b===cut[1];if(hot&&f>.015)continue;
+ const u=pts[a],v=pts[b];ordered.push([(u[2]+v[2])/2-.22,()=>{
+ ctx.lineWidth=scale*(hot?.20:.09);ctx.lineCap='round';ctx.strokeStyle=hot?'#ffde84':'#95b8ca';
+ if(hot){ctx.shadowColor='#ffad45';ctx.shadowBlur=18}
+ ctx.beginPath();ctx.moveTo(u[0]*scale,-u[1]*scale);ctx.lineTo(v[0]*scale,-v[1]*scale);ctx.stroke();ctx.shadowBlur=0
+ }])
+ }
+ pts.forEach(([x,y,z,e],i)=>{ordered.push([z+(cut.includes(i)?15:0),()=>{
+ x*=scale;y*=-scale;const r=scale*(cut.includes(i)?.38:.23);
+ const fill=ctx.createRadialGradient(x-.32*r,y-.38*r,0,x,y,r);fill.addColorStop(0,'#fff');fill.addColorStop(.4,colors[e]);fill.addColorStop(1,'#243b55');
+ ctx.beginPath();ctx.arc(x,y,r,0,tau);ctx.fillStyle=fill;ctx.fill()
+ }])});
+ ordered.sort((a,b)=>a[0]-b[0]).forEach(x=>x[1]());
+ ctx.font='bold 30px system-ui';ctx.textAlign='center';
+ cut.forEach((v,i)=>{const x=pts[v][0]*scale,y=i?75:-60;ctx.fillStyle=colors[pts[v][3]];ctx.strokeStyle='#061425';ctx.lineWidth=7;ctx.strokeText(i?'P':'O3′',x,y);ctx.fillText(i?'P':'O3′',x,y)});
+ ctx.restore();
+ const names=['C31 / A32','C1533 / A1534','C1536 / U1537'];
+ $('#atomName').textContent='7NBU  ·  '+chain+'  ·  '+names[j];
+ $('#atomState').textContent=f>.015?'Fragment separation · schematic':'O3′–P bond · deposited coordinates';
+}
+
 let t=0,last=0,visible=true,paused=motion.matches,drag=false;
 // Stretch the two close-ups without changing the existing camera spline.
 function seconds(v){if(v>38)return 48+(v-38)/2;return v+Math.min(4,Math.max(0,v-21))+Math.min(6,Math.max(0,v-28))}
 function sceneTime(v){if(v>48)return 38+2*(v-48);return v-Math.min(4,Math.max(0,(v-21)/2))-Math.min(6,Math.max(0,(v-32)/2))}
 function render(){
+ atomicView(t);
  let [x,y,d,a,b,z]=camera(t),w=canvas.width,h=canvas.height,phase=t*tau/58;
  if(gl){
  gl.viewport(0,0,w,h);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
@@ -2107,7 +2162,7 @@ function render(){
  if(info){const [title,line,body,ref,doi]=info;
  plate.innerHTML='<h2>'+title+'</h2><div class="readout">'+line+'</div><p>'+body+'</p><footer>'+(doi?'<a target="_blank" rel="noreferrer" href="https://doi.org/'+doi+'">'+ref+' ↗</a>':ref)+(n===4?'　<a target="_blank" rel="noreferrer" href="https://doi.org/10.1093/nar/gkag571">RelS · 2026 ↗</a>':'')+'</footer>'}
  }
- const label=$('.scene small');
+ const label=$('.scene > small');
  if(label.dataset.name!==name){label.dataset.name=name;label.style.color=color;label.innerHTML='<b>'+name+'</b>'+detail}
 }
 new ResizeObserver(()=>resize()).observe(canvas);
