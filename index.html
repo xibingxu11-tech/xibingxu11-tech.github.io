@@ -1320,7 +1320,7 @@ section{scroll-margin-top:60px}
   <main id="main">
     <style>
 #top{height:365svh;scroll-margin-top:68px}
-.cinema{position:sticky;top:68px;height:calc(100svh - 68px);min-height:530px;overflow:hidden;background:radial-gradient(ellipse 52% 72% at 75% 47%,#10313c,#08192188 64%,transparent),#06131c}
+.cinema{position:sticky;top:68px;height:calc(100svh - 68px);min-height:530px;overflow:hidden;background:radial-gradient(ellipse 52% 72% at 75% 47%,#103650,#08162888 64%,transparent),#050e1d}
 .stage{display:grid;grid-template-columns:48% 52%;height:calc(100% - 88px);align-items:center}
 .story{position:relative;z-index:2;pointer-events:none}
 .story h1{font-size:min(6.1vw,10svh,91px);line-height:1.02;letter-spacing:-.05em;margin:24px 0}
@@ -1351,7 +1351,7 @@ section{scroll-margin-top:60px}
 .track button b{display:none}.track button span{margin:0;text-align:center;font-size:13px}
 .track button[aria-current=true]:before{top:-11px}
 .track a{font-size:12px}.stage,.track{width:90%}
-.cinema{background:radial-gradient(ellipse at 55% 69%,#10313c,transparent 58%),#06131c}
+.cinema{background:radial-gradient(ellipse at 55% 69%,#103650,transparent 58%),#050e1d}
 }
 @media(max-height:599px){#top{height:auto}.cinema{position:relative;top:0;height:610px}}
 @media(prefers-reduced-motion:reduce){#top{height:auto}}
@@ -1395,16 +1395,15 @@ section{scroll-margin-top:60px}
 <div class="eyebrow">Xibing Xu, PhD · Molecular microbiologist</div>
 <div class="intro"><h1>The Molecular<br>Logic of <i>Bacterial<br>Survival</i></h1>
 <p>I study how bacteria control the proteins they make, keep them functional and adapt to changing conditions.</p></div><div class="plate" hidden></div>
-</div><div class="scene"><canvas id="life" aria-label="A continuous journey inside a bacterium, from translation to membrane protein quality control"></canvas><canvas id="genome" width="1200" height="960" hidden aria-label="Circular chromosome with adjacent menA3 and menT3 genes transcribed in the same direction" style="position:absolute;inset:0;margin:auto;width:100%;height:100%;object-fit:contain;pointer-events:none"></canvas><svg id="taModel" viewBox="0 0 330 88" aria-hidden="true" style="position:absolute;bottom:1%;left:50%;transform:translateX(-50%);width:min(96%,380px);pointer-events:none;display:none"><rect width="330" height="88" rx="18" fill="#051428" opacity=".92"/><g text-anchor="middle" font-family="system-ui" font-size="16" font-weight="600"><g id="anti"><rect x="17" y="26" width="93" height="36" rx="18" fill="#123d48" stroke="#77e9db"/><text x="64" y="50" fill="#90f7e4">MenA3</text><path d="M111 44H138" stroke="#9beae4" stroke-width="2" stroke-dasharray="3 4"/></g><rect x="139" y="26" width="93" height="36" rx="18" fill="#302952" stroke="#c6a9ff"/><text x="185" y="50" fill="#e1d4ff">MenT3</text><g fill="none" stroke="#ffd889" stroke-width="2"><path id="selfP" pathLength="1" stroke-dasharray="1" d="M186 25 C186 0 250 3 250 30"/><path id="pTip" d="M244 24l6 7 6-7"/></g><g id="phos"><path d="M232 44H244" stroke="#ffd889"/><circle cx="258" cy="44" r="15" fill="#ffd889"/><text x="258" y="50" fill="#142338">P</text><text x="185" y="79" font-size="12" fill="#ffdf9a">Reduced activity</text></g></g></svg><div id="atomic" hidden><button type="button" aria-pressed="false" id="lensSwitch">Atomic view</button><div id="atomBody"><b id="atomName"></b><canvas width="820" height="460" id="localView" aria-label="Two RNA residues from 7NBU. Drag horizontally to rotate around the highlighted bond."></canvas><div id="atomState"></div><span class="gesture">Drag to rotate</span></div></div><span class="bond" hidden></span><small>Bacterial cell · schematic</small></div></div>
-<div class="wrap track" aria-label="Animation playback"><button class="toggle" aria-label="Pause animation">❚❚</button><label for="seek">PDB STRUCTURES · ANIMATED MODEL</label><input id="seek" aria-label="Animation timeline" type="range" min="0" max="7100" value="0"><time>0:00 / 1:11</time><a href="#research">Research ↓</a></div>
+</div><div class="scene"><canvas id="life" aria-label="A continuous journey inside a bacterium, from translation to membrane protein quality control"></canvas><div id="atomic" hidden><button type="button" aria-pressed="false" id="lensSwitch">Atomic view</button><div id="atomBody"><b id="atomName"></b><canvas width="820" height="460" id="localView" aria-label="Two RNA residues from 7NBU. Drag horizontally to rotate around the highlighted bond."></canvas><div id="atomState"></div><span class="gesture">Drag to rotate</span></div></div><span class="bond" hidden></span><small>Bacterial cell · schematic</small></div></div>
+<div class="wrap track" aria-label="Animation playback"><button class="toggle" aria-label="Pause animation">❚❚</button><label for="seek">PDB STRUCTURES · ANIMATED MODEL</label><input id="seek" aria-label="Animation timeline" type="range" min="0" max="5800" value="0"><time>0:00 / 0:58</time><a href="#research">Research ↓</a></div>
 </div></header>
 <aside class="wrap evidence" aria-label="Scientific notes">
 <div><h2>Reading the animation</h2><p>Independent experiments share one visual setting. The animation does not imply a sequence of reactions in one cell. Shapes, motions and timing are illustrative.</p></div>
 <div>
-<details><summary>00　The chromosomal <i>menAT3</i> operon</summary><p>The chromosome map highlights the <i>menAT3</i> locus in <i>M. tuberculosis</i> H37Rv. The arrows show the transcriptional order of <i>menA3</i> (Rv1044) and <i>menT3</i> (Rv1045). The highlighted region is enlarged for visibility. Gene lengths, spacing and transcript boundaries are schematic. The following 70S view illustrates translation in general.</p><p><a href="https://doi.org/10.1038/s41467-024-51934-1">MenAT gene maps · Fig. 1a ↗</a>　<a href="https://doi.org/10.1038/s41467-024-53931-w">Native operon ↗</a></p><button data-at="5">Replay the operon</button></details>
 <details><summary>Structure key　·　PDB coordinates and model limits</summary>
 <p>Author chain IDs are used below. Each link opens the experimental entry. The ribosome scene preserves the experimental complex. The toxin surfaces are smoothed from deposited atom positions. The two free tRNA encounters, fragment motion and cellular environment are illustrative.</p>
-<p><b>70S complex</b>　<a href="https://www.rcsb.org/structure/7NBU" target="_blank" rel="noreferrer">7NBU ↗</a> · <i>E. coli</i> 70S with <i>M. tuberculosis</i> HigB1 K95A (Y), mRNA (X), P-site initiator tRNA (V) and a partial E-site tRNA (W). The cutaway uses coarse-grained spheres at subunit Cα and C4′ positions (blue 30S, slate 50S) and a rose surface for HigB1. Backbone ribbons follow P, C4′ and O3′ coordinates. Teal marks tRNA, violet marks mRNA and lilac marks the 16S tail. The amber peptide is schematic.</p>
+<p><b>70S complex</b>　<a href="https://www.rcsb.org/structure/7NBU" target="_blank" rel="noreferrer">7NBU ↗</a> · <i>E. coli</i> 70S with <i>M. tuberculosis</i> HigB1 K95A (Y), mRNA (X), P-site initiator tRNA (V) and a partial E-site tRNA (W). The cutaway uses smoothed surfaces derived from subunit Cα and C4′ markers (blue 30S, ivory 50S) and a lavender surface for HigB1. Backbone ribbons follow P, C4′ and O3′ coordinates. Mint marks tRNA, coral marks mRNA and lilac marks the 16S tail.</p>
 <p><b>MenT3</b>　<a target="_blank" rel="noreferrer" href="https://www.rcsb.org/structure/6Y5U">6Y5U ↗</a> A · <b>tRNA<sup>Ser</sup></b>　<a target="_blank" rel="noreferrer" href="https://www.rcsb.org/structure/8P7D">8P7D ↗</a> R. The serine tRNA is a cross-species template from <i>Trichoplusia ni</i>. Coordinates end at C74. A pale connector represents modeled C75 and A76 before the gold extension.</p>
 <p><b>SagAbiEii</b>　<a target="_blank" rel="noreferrer" href="https://www.rcsb.org/structure/9HLO">9HLO ↗</a> B · <b>tRNA<sup>Leu</sup></b>　<a target="_blank" rel="noreferrer" href="https://www.rcsb.org/structure/1WZ2">1WZ2 ↗</a> C. An archaeal leucine tRNA provides the fold. The illustrated branch marks the loop region only.</p>
 <p><b>16S rRNA</b>　The 3′ tail is chain A of 7NBU. Rings are projected from the midpoints of the O3′–P bonds. Neither RelE1 nor RelS is present in the deposited complex. Their sites are sequence-based annotations, not observed binding poses.</p>
@@ -1413,7 +1412,6 @@ section{scroll-margin-top:60px}
 <details><summary>01　MenT3 and the acceptor end of tRNA</summary>
 <p>In <i>M. tuberculosis</i>, MenT3 preferentially extends serine tRNAs. The film shows one mature substrate and three added cytidines. Extension lengths vary. The altered terminus prevents normal charging by seryl-tRNA synthetase.</p>
 <p><a href="https://doi.org/10.1038/s41467-024-53931-w">Nature Communications (2024), Figs. 2–4 ↗</a></p><button data-at="11.6">Replay extension</button></details>
-<details><summary>01b　The MenA3–MenT3 toxin–antitoxin system</summary><p>MenA3 induces MenT3 to phosphorylate itself. The violet MenT3 surface fades to blue as its activity drops. The gold P marks the phosphorylated state. The diagram shows regulation schematically, without assigning a binding pose. The extended tRNA remains unchanged.</p><p><a href="https://doi.org/10.1038/s41467-024-51934-1">Nature Communications (2024) ↗</a></p><button data-at="15.05">Replay TA regulation</button></details>
 <details><summary>02　An internal tRNA branch</summary><p>The SagAbiEii illustration represents a preliminary model of branching in the anticodon loop. It is shown separately from the published MenT3 work. Neither the linkage chemistry nor a fixed branch length is inferred from this drawing.</p><button data-at="16.8">Replay branching</button></details>
 <details><summary>03　HigB1 and mRNA</summary>
 <p>The A-site CCA codon spans C30, C31 and A32 of chain X. The approach is illustrative. Only the final bound pose of K95A comes from 7NBU. The animation separates the RNA at C31–A32 to illustrate the reaction of wild-type HigB1.</p>
@@ -1421,7 +1419,7 @@ section{scroll-margin-top:60px}
 <details><summary>04　Two distinct sites on 16S rRNA</summary>
 <svg viewBox="0 0 530 172" width="100%" role="img" aria-label="16S rRNA from C1517 to U1521. RelE1 cuts after C1517. RelS cuts after C1520." style="max-width:660px;font:16px system-ui;text-anchor:middle;fill:#dce7f1"><path d="M37 78H493" stroke="#7998af" stroke-width="2"/><text x="20" y="84">5′</text><text x="510" y="84">3′</text><circle cx="85" cy="78" r="21" fill="#11253c" stroke="#8aa1bc"/><text x="85" y="84">C</text><text x="85" y="120" font-size="14">1517</text><circle cx="175" cy="78" r="21" fill="#11253c" stroke="#8aa1bc"/><text x="175" y="84">A</text><text x="175" y="120" font-size="14">1518</text><circle cx="265" cy="78" r="21" fill="#11253c" stroke="#dcaef4"/><text x="265" y="84">C</text><text x="265" y="120" font-size="14">1519</text><circle cx="355" cy="78" r="21" fill="#11253c" stroke="#dcaef4"/><text x="355" y="84">C</text><text x="355" y="120" font-size="14">1520</text><circle cx="445" cy="78" r="21" fill="#11253c" stroke="#dcaef4"/><text x="445" y="84">U</text><text x="445" y="120" font-size="14">1521</text><text x="130" y="22" fill="#ffdf92">RelE1</text><path d="M130 32v42m-6 -9l6 9 6 -9" stroke="#ffdf92" stroke-width="2.5" fill="none"/><text x="400" y="22" fill="#eab2ff">RelS</text><path d="M400 32v42m-6 -9l6 9 6 -9" stroke="#eab2ff" stroke-width="2.5" fill="none"/><path d="M244 132H488l-7 -5m7 5 -7 5" fill="none" stroke="#eab2ff"/><text x="362" y="155" fill="#eab2ff" font-size="14">Anti-SD core continues to U1524</text></svg><p>RelE1 cleaves immediately upstream of the anti-Shine–Dalgarno core. It acts on 30S subunits and 70S ribosomes without requiring ongoing translation. RelS cleaves within the core, three nucleotides farther toward the 3′ end. The diagram uses mycobacterial numbering. Aligning the conserved CACCUCCU segment maps C1517–A1518 to C1533–A1534 and C1520–U1521 to C1536–U1537 in 7NBU chain A. Each site is shown on a fresh copy of the intact RNA. Gold marks the separated 3′ fragment. Its displacement is illustrative.</p>
 <p><a href="https://doi.org/10.1093/nar/gkaf1070">RelE1 · Fig. 5 (2025) ↗</a>　<a href="https://doi.org/10.1093/nar/gkag571">RelS · Fig. 5C–D (2026) ↗</a></p><button data-at="27.9">Replay RelE1</button> <button data-at="30.87">Replay RelS</button></details>
-<details><summary>05　From protein synthesis to membrane quality control</summary><p>The amber ribbon and membrane assembly introduce a research question about the fate of newly made proteins. Their placement does not establish a direct interaction, a stoichiometry or an experimentally determined FloA–NfeD structure.</p><button data-at="36">Replay protein journey</button></details>
+<details><summary>05　From protein synthesis to membrane quality control</summary><p>The rose ribbon and membrane assembly introduce a research question about the fate of newly made proteins. Their placement does not establish a direct interaction, a stoichiometry or an experimentally determined FloA–NfeD structure.</p><button data-at="36">Replay protein journey</button></details>
 </div></aside><div class="metric-band" aria-label="Career highlights">
       <div class="wrap metrics">
         <div class="metric"><strong>3</strong><span>countries of research experience</span></div>
@@ -1803,31 +1801,7 @@ function band(path,id,width,shift=[0,0,0]){
 }
 let tailStart=0,tailCount=0,messageStart=0,messageCount=0;
 if(gl){
-
- // Estimate local burial from neighbouring residue markers in a spatial grid.
- const bins=new Map(),residues=[],cell=(x,y,z)=>Math.floor(x*8)+64*Math.floor(y*8)+4096*Math.floor(z*8);
- for(let j=0;j<2;j++)sites('r'+j,(x,y,z)=>{
-   const key=cell(x,y,z),p={x,y,z,j,key};
-   if(!bins.has(key))bins.set(key,[]);
-   bins.get(key).push(p);residues.push(p)
- });
- for(const {x,y,z,j,key} of residues){
-   let density=0;
-   for(let a=-1;a<=1;a++)for(let b=-1;b<=1;b++)for(let c=-1;c<=1;c++){
-     const neighbours=bins.get(key+a+b*64+c*4096);
-     if(neighbours)for(const p of neighbours){
-       const r2=(p.x-x)**2+(p.y-y)**2+(p.z-z)**2;
-       density+=Math.max(0,1-64*r2)
-     }
-   }
-   const shade=Math.max(.48,1.14-.031*density);
-   const blue=sin(x*15+y*6)+cos(13*z-8*y)+sin(11*y-4*z)>(j?1.05:-.5);
-   const rgb=blue?[.36,.59,.72]:j?[.58,.59,.62]:[.42,.51,.6];
-   data.push(x,y,z,.035,...rgb.map(v=>v*shade),40+j)
- }
- sites('r2',(x,y,z)=>data.push(x,y,z,.023,.04,.81,.76,42));
- for(let i=24;i<=33;i++)sites('X'+i,(x,y,z)=>data.push(x,y,z,.015,.78,.55,.98,i<=31?10:11));
- ribbon();
+ envelope('r0',50);envelope('r1',51);ribbon();
  envelope('r3',143);
  band(pdb.initiator,42,.022);
  tailStart=triangles.length/8;band(pdb.tail,12,.012);tailCount=triangles.length/8-tailStart;
@@ -1835,11 +1809,11 @@ if(gl){
  band(pdb.before,10,.019);band(pdb.after,11,.019);
  messageCount=triangles.length/8-messageStart;
 }
-if(!gl)for(let j=0;j<2;j++)sites('r'+j,(x,y,z)=>point(x,y,z,.05,j?2:1,40+j));
+if(!gl)for(let j=0;j<2;j++)sites('r'+j,(x,y,z)=>point(x,y,z,.05,j?16:15,40+j));
 if(!gl){sites('r2',(x,y,z)=>point(x,y,z,.029,11,42));
 sites('r3',(x,y,z)=>point(x,y,z,.016,9,43));
 
-for(let i=24;i<=33;i++)sites('X'+i,(x,y,z)=>point(x,y,z,.014,10,i<=31?10:11));
+for(let i=24;i<=33;i++)sites('X'+i,(x,y,z)=>point(x,y,z,.014,i===31||i===32?13:6,i<=31?10:11));
 
 for(let i=1500;i<=1540;i++)sites('A'+i,(x,y,z)=>point(x,y,z,.012,i<1528?7:i>=1535?10:8,i<1528?44:i<=1533?12:i<=1536?16:17));
 }
@@ -1863,7 +1837,7 @@ function substrate(key,x,y,branch){
 substrate('8P7D',1.86,.94,false);
 substrate('1WZ2',3.21,.94,true);
 // The chain remains in the same world coordinates throughout the flight.
-if(!gl)for(let i=0;i<1200;i++)point(...chain(i/1200),.052,4,2);
+if(!gl)for(let i=0;i<1200;i++)point(...chain(i/1200),.052,14,2);
 for(let i=-49;i<=49;i++)for(let j=-23;j<=23;j++){
  let x=i*.165,z=j*.165,y=sqrt(64-z*z);
  if((x-1.6)**2+z*z<.76)continue;
@@ -1964,7 +1938,7 @@ function init(){
  float focus=smoothstep(21.,22.9,clock)*(1.-smoothstep(33.,35.,clock));
  float tail=smoothstep(26.,28.4,clock)*(1.-smoothstep(33.,35.,clock));
  if(k==40.||k==41.||k==44.||k==50.||k==51.){
- float slice=smoothstep(8.12,9.32,clock)*(1.-smoothstep(33.,35.,clock));
+ float slice=smoothstep(9.,10.8,clock)*(1.-smoothstep(33.,35.,clock));
  fade*=1.-smoothstep(.0,.17,pos.z+1.4*slice-1.28);
  fade*=1.-.6*smoothstep(10.,12.,clock)*(1.-smoothstep(33.,36.,clock));
  fade*=1.-focus*smoothstep(-.23,-.025,pos.z);
@@ -1990,22 +1964,11 @@ function init(){
  radius*=1.24;
  }else if(k==6.)fade*=(1.-smoothstep(8.,22.,d))*(1.-smoothstep(4.,8.,abs(pos.x)))*(1.-smoothstep(2.6,3.8,abs(pos.z)));
  if(k==7.)fade*=.65;
- if(k==0.||k==7.)fade*=.14+.86*smoothstep(5.,17.,d);
- if((k==10.||k==11.)&&ink.a<50.)fade*=1.-smoothstep(22.8,23.5,clock);
  gl_PointSize=clamp(2.*radius+blur*3.,1.,104.);
  tint=vec4(ink.rgb*mix(.24,1.,smoothstep(-.63,.18,p.z/d))+flash*vec3(1.,.85,.54),fade);
- if(k==52.)fade*=(1.-focus)*(1.-smoothstep(10.5,12.,clock)+smoothstep(33.,35.,clock))*(1.-smoothstep(50.,55.,clock));
+ if(k==52.)fade*=(1.-focus)*smoothstep(33.,35.,clock)*(1.-smoothstep(50.,55.,clock));
  if(ink.a>=50.)tint=vec4(pos.xyz,fade);
- if(k==32.)tint.x=smoothstep(15.25,15.36,clock);
  if(k==12.)tint.x=separate;
- if(k==40.||k==41.||k==42.||k==10.||k==11.){
-   if(ink.a<50.){
-     blur=-1.;
-     tint.rgb=ink.rgb*mix(.48,1.,smoothstep(-.7,.45,p.z/d));
-     if(k==40.||k==41.)tint.rgb*=1.-.52*focus;
-     if(k==10.||k==11.)tint.rgb+=flash*vec3(1.,.8,.3);
-   }
- }
  if(ink.a<50.&&fade<.005)gl_Position=vec4(3.,3.,3.,1.);
  }`);
  shader(gl.FRAGMENT_SHADER,`
@@ -2016,16 +1979,14 @@ function init(){
  if(tint.a<.06)discard;
  vec3 N=normalize(surface.xyz);
  bool peptide=abs(surface.w-52.)<.5;
- vec3 base=peptide?vec3(1.,.61,.19):(surface.w>50.5?vec3(.91,.88,.81):vec3(.36,.52,.86));
+ vec3 base=peptide?vec3(1.,.28,.47):(surface.w>50.5?vec3(.91,.88,.81):vec3(.36,.52,.86));
  if(surface.w>100.){
  float id=floor(surface.w-99.5);
  if(id==16.||id==17.)id=12.;
- if(id==32.)base=mix(vec3(.69,.58,.94),vec3(.39,.56,.67),tint.x);
- else if(id==43.)base=vec3(.99,.44,.49);
- else if(id==33.)base=vec3(.69,.58,.94);
- else if(id==10.||id==11.)base=vec3(.79,.55,1.);
+ if(id==43.||id==32.||id==33.)base=vec3(.69,.58,.94);
+ else if(id==10.||id==11.)base=vec3(1.,.51,.34);
  else if(id==12.)base=mix(vec3(.91,.67,.91),vec3(1.,.83,.43),tint.x);
- else base=vec3(.08,.86,.78);
+ else base=vec3(.29,.92,.79);
  }
  vec3 light=normalize(vec3(-.48,.78,.62));
  float key=max(0.,dot(N,light));
@@ -2037,14 +1998,6 @@ function init(){
  gl_FragColor=vec4(lit,tint.a);return;
  }
  vec2 uv=gl_PointCoord*2.-1.;float r=dot(uv,uv);
- if(blur<-.5){
-   if(r>1.)discard;
-   vec3 N=vec3(uv.x,-uv.y,sqrt(1.-r));
-   float key=max(0.,dot(N,vec3(-.48,.63,.61)));
-   float glint=pow(max(0.,dot(N,vec3(-.27,.35,.897))),20.);
-   vec3 col=tint.rgb*(.34+.69*key+.12*N.z)+.18*glint+.07*r*r*vec3(.43,.74,.96);
-   gl_FragColor=vec4(col,tint.a*(1.-smoothstep(.88,1.,r)));return;
- }
  if(r>.77)discard;
  vec3 n=vec3(uv,sqrt(1.-r));
  float diffuse=max(0.,dot(n,vec3(-.44,-.64,.63)));
@@ -2059,8 +2012,8 @@ function init(){
 }
 if(gl)init();
 const path=[
- [0,0,0,50,-.37,.03,.38],[4,0,.4,39,-.13,.09,.26],[8.08,0,.27,3.96,.39,.09,.13],[9.35,.04,.17,1.82,.15,.04,-.38],[10.35,.02,.16,1.78,-.04,.02,-.48],
- [10.95,.49,.37,3.5,-.09,0,-.07],[12.5,1.97,1.03,2.92,-.13,0,.035],[15.4,2.02,1.04,2.91,.08,0,-.04],
+ [0,0,0,50,-.37,.03,.38],[4,0,.4,39,-.13,.09,.26],[9,0,.4,4.1,.38,.07,.08],
+ [10.5,.36,.25,4.6,.15,0,-.07],[12.5,1.97,1.03,2.92,-.13,0,.035],[15.4,2.02,1.04,2.91,.08,0,-.04],
  [17.6,3.19,.84,2.97,.1,0,0],[20.1,3.15,.82,2.95,-.08,0,.025],
  [21.8,.59,.22,3.55,.06,0,.08],[22.75,.33,.15,2.08,.04,0,0],[23.65,.107,-.03,.62,.03,0,0],[25.7,.135,-.045,.56,-.09,.02,-.04],[27.2,-.11,-.09,1.22,0,0,0],
  [28.9,-.275,-.119,.32,0,0,0],[30.4,-.305,-.145,.385,0,0,0],[31.8,-.321,-.103,.32,0,0,0],[33,-.357,-.14,.42,0,0,0],
@@ -2123,66 +2076,11 @@ function atomicView(t){
 
 let t=0,last=0,visible=true,paused=motion.matches,drag=false;
 // Stretch the two close-ups without changing the existing camera spline.
-function taRamp(x){return Math.max(0,Math.min(1,x))}
-function seconds(v){return baseSeconds(v)+7*taRamp((v-5)/1.5)+6*taRamp((v-15.05)/.55)}
-function sceneTime(v){v-=7*taRamp((v-5)/8.5);return baseSceneTime(v-6*taRamp((v-15.05)/6.55))}
-function baseSeconds(v){if(v>38)return 48+(v-38)/2;return v+Math.min(4,Math.max(0,v-21))+Math.min(6,Math.max(0,v-28))}
-function baseSceneTime(v){if(v>48)return 38+2*(v-48);return v-Math.min(4,Math.max(0,(v-21)/2))-Math.min(6,Math.max(0,(v-32)/2))}
-function operonFrame(u){
- const panel=$('#genome'),show=u>=0&&u<8.5;
- panel.hidden=!show;
- const fade=Math.min(taRamp(u/.65),taRamp((8.5-u)/.75));
- canvas.style.opacity=1-.92*fade;
- if(!show)return;
- panel.style.opacity=fade;
- const c=panel.getContext('2d'),mint='#82efdb',purple='#c6abff',gold='#ffd48b';
- c.setTransform(2,0,0,2,0,0);c.clearRect(0,0,600,480);
- const ease=(start,duration)=>{const a=taRamp((u-start)/duration);return a*a*(3-2*a)};
- const zoom=ease(1.35,1.55),r=138-65*zoom,cx=300,cy=222-109*zoom;
- function line(pts,col,width){c.beginPath();for(const [x,y] of pts)c.lineTo(x,y);c.strokeStyle=col;c.lineWidth=width;c.stroke()}
- function label(str,x,y,size,color='#e4f2ff',style='500'){c.fillStyle=color;c.textAlign='center';c.font=style+' '+size+'px system-ui';c.fillText(str,x,y)}
- function arc(rad,a,b,color,width){c.strokeStyle=color;c.lineWidth=width;c.beginPath();c.arc(cx,cy,rad,a,b);c.stroke()}
- const angle=.13;
- for(let j=0;j<90;j++){const a=j*Math.PI/45;arc(r-14,a,a+.012,'#8dc1dd',j%5?5:12)}
- arc(r,0,Math.PI*2,'#477fa2',6);arc(r+8,0,Math.PI*2,'#aed8ef',2);
- c.shadowColor=gold;c.shadowBlur=23*ease(.35,.8);arc(r+3,angle-.09,angle-.09+.18*ease(.35,.8),gold,14);c.shadowBlur=0;
- label('H37Rv',cx,cy+6,25,'#eff8ff','600');
- c.globalAlpha=1-zoom;label('Circular chromosome',300,420,23);c.globalAlpha=ease(.65,.5);
- label('menAT3',cx+r+64,cy+8,22,gold,'italic 600');
- const px=cx+(r+4)*Math.cos(angle),py=cy+(r+4)*Math.sin(angle);
- c.globalAlpha=zoom;
- for(const end of [76,524])line([[px,py],[px+(end-px)*zoom,py+(239-py)*zoom]],'#e7ca8f88',1.5);
- c.globalAlpha=ease(2.1,.65);
- for(let j=0;j<53;j++){let x=14+11*j,h=10*Math.sin(j*.55+u*.85);line([[x,269-h],[x,269+h]],'#90b2d5',2)}
- for(const sign of [-1,1])line(Array.from({length:573},(_,j)=>[14+j,269+sign*10*Math.sin(j*.05+u*.85)]),sign===1?'#669ac3':'#b8daed',3);
- function gene(x,end,name,id,role,color,start){
- c.globalAlpha=ease(start,.6);
- c.fillStyle=color;c.beginPath();for(const [X,Y] of [[x,245],[end-20,245],[end-20,236],[end,269],[end-20,302],[end-20,293],[x,293]])c.lineTo(X,Y);c.closePath();c.fill();
- const mid=(x+end-12)/2;label(name,mid,278,26,'#09192c','italic 700');label(id,mid,326,21,color);label(role,mid,353,20)
- }
- gene(76,258,'menA3','Rv1044','Antitoxin',mint,2.52);
- gene(262,524,'menT3','Rv1045','Toxin',purple,2.99);
- const tx=ease(4.05,2.1);c.globalAlpha=ease(3.95,.36);
- label('5′',53,403,21,gold);line(Array.from({length:1+Math.floor(448*tx)},(_,i)=>[76+i,395+4*Math.sin(i*.083-u*2)]),'#ffab93',5);
- c.globalAlpha=ease(5.96,.4);label('3′',547,403,21,gold);label('One mRNA · two coding regions',300,447,22,'#ffb79f');
- c.globalAlpha=1;
-}
-const sphereCache=new Map();
-function sphereSprite(rgb){
- const key=rgb.join(',');
- if(sphereCache.has(key))return sphereCache.get(key);
- const tile=document.createElement('canvas');tile.width=tile.height=48;
- const c=tile.getContext('2d'),grad=c.createRadialGradient(17,15,0,24,24,24);
- for(const [at,v,light] of [[0,1.04,46],[.18,1,7],[.52,.83,0],[.9,.38,0],[1,.52,3]]){
-  grad.addColorStop(at,'rgb('+rgb.map(x=>Math.min(255,Math.round(v*x+light))).join(',')+')')
- }
- c.fillStyle=grad;c.beginPath();c.arc(24,24,24,0,tau);c.fill();
- sphereCache.set(key,tile);return tile
-}
+function seconds(v){if(v>38)return 48+(v-38)/2;return v+Math.min(4,Math.max(0,v-21))+Math.min(6,Math.max(0,v-28))}
+function sceneTime(v){if(v>48)return 38+2*(v-48);return v-Math.min(4,Math.max(0,(v-21)/2))-Math.min(6,Math.max(0,(v-32)/2))}
 function render(){
  atomicView(t);
  let [x,y,d,a,b,z]=camera(t),w=canvas.width,h=canvas.height,phase=t*tau/58;
- if(t>14.75&&t<16.4){const ease=Math.min(taRamp((t-14.75)/.45),taRamp((16.4-t)/.8));d+=.42*ease;y+=.08*ease}
  if(gl){
  gl.viewport(0,0,w,h);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
  gl.uniform4f(gl.getUniformLocation(prog,'cam'),x,y,d,phase*6);
@@ -2199,15 +2097,12 @@ function render(){
  gl.clear(gl.DEPTH_BUFFER_BIT);
  gl.drawArrays(gl.TRIANGLES,vertices.length/8-meshCount+tailStart,tailCount);
  }
- if(d>10){gl.depthMask(false);gl.blendFuncSeparate(gl.SRC_ALPHA,gl.ONE,gl.ONE,gl.ONE_MINUS_SRC_ALPHA);gl.drawArrays(gl.POINTS,solid,vertices.length/8-meshCount-solid);gl.depthMask(true);gl.blendFuncSeparate(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA,gl.ONE,gl.ONE_MINUS_SRC_ALPHA)}
+ if(d>10){gl.depthMask(false);gl.blendFuncSeparate(gl.SRC_ALPHA,gl.ONE,gl.ONE,gl.ONE_MINUS_SRC_ALPHA);gl.drawArrays(gl.POINTS,solid,vertices.length/8-solid);gl.depthMask(true);gl.blendFuncSeparate(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA,gl.ONE,gl.ONE_MINUS_SRC_ALPHA)}
  }else{
  const g=canvas.getContext('2d');g.clearRect(0,0,w,h);g.save();g.translate(w/2,h/2);g.rotate(-z);
- const balls=[],cutaway=Math.max(0,Math.min(1,(t-8.12)/1.2,(35-t)/2));
- for(let i=0;i<vertices.length;i+=vertices[i+7]>=40||vertices[i+7]>=10&&vertices[i+7]<=17?8:24){
+ for(let i=0;i<vertices.length;i+=24){
  let u=vertices[i]-x,v=vertices[i+1]-y,q=vertices[i+2],k=vertices[i+7],depth=d-q*cos(a)-u*sin(a);
  const smooth=(a,b)=>{let r=Math.min(1,Math.max(0,(t-a)/(b-a)));return r*r*(3-2*r)};
- if((k===0||k===7)&&d<6||k===6&&d>21||k===2&&t>11&&t<34)continue;
- if((k===40||k===41)&&q>1.3-1.42*cutaway||k===42&&t>21.8&&t<34)continue;
  if(k===43){if(t<21.3||t>26.9)continue;let travel=1-smooth(21.7,23.36);u+=1.26*travel;v+=.55*travel+.17*sin(PI*travel);q+=.17*travel}
  if([12,16,17].includes(k)){
  if(t>30.68&&t<30.97||t>33.85&&t<34.35)continue;
@@ -2223,19 +2118,9 @@ function render(){
  if(t>22&&t<34&&((k>=40&&k!==43&&q>-.06)||k<10))continue;
  if(t>27&&t<34&&[43,10,11].includes(k))continue;
  const U=u*cos(a)-q*sin(a),W=q*cos(a)+u*sin(a),V=v*cos(b)-W*sin(b);depth=d-W*cos(b)-v*sin(b);if(depth<.1)continue;let f=Math.min(w*.94,h*1.23)/depth,r=vertices[i+3]*f;
- if(Math.abs(U*f)>w*.72+r||Math.abs(V*f)>h*.85+r)continue;
- if(k>=40||k>=10&&k<=17||k===2){
-   const sub=k===40||k===41,blue=sin(vertices[i]*15+vertices[i+1]*6)+cos(13*q-8*vertices[i+1])+sin(11*vertices[i+1]-4*q)>(k===41?1.05:-.5);
-   const rgb=sub?(blue?[85,145,176]:[133,141,154]):k===42?[10,210,193]:k===43?[242,106,119]:[4,5,6].map(j=>Math.floor(vertices[i+j]*255));
-   const alpha=sub&&t>21.8&&t<34?.16:k===12&&t>21&&t<27?.18:1;
-   balls.push([depth-((k===10||k===11)&&t>21.7||k===12&&t>27&&t<34?5:0),U*f,-V*f,r*(sub?.72:1),sphereSprite(rgb),alpha]);continue
- }
  g.fillStyle='rgba('+[4,5,6].map(j=>Math.floor(vertices[i+j]*240)).join(',')+','+(k===1?.22:.78)+')';
  g.beginPath();g.arc(U*f,-V*f,r,0,tau);g.fill()
- }
- balls.sort((a,b)=>b[0]-a[0]);
- for(const [,X,Y,R,img,alpha] of balls){g.globalAlpha=alpha;g.drawImage(img,X-R,Y-R,2*R,2*R)}
- g.restore()
+ }g.restore()
  }
  // Project each bond midpoint with the same camera as the coordinate cloud.
  const marker=$('.bond'),key=t<27?'cut31':t<30.85?'cut1533':'cut1536';
@@ -2249,35 +2134,23 @@ function render(){
  marker.dataset.label=key==='cut31'?'HigB1':key==='cut1533'?'RelE1':'RelS';
  marker.style.color=key==='cut1536'?'#86ffeb':'#ffe49e'
  }
- const sec=seconds(t);operonFrame(sec-5);bar.value=Math.round(sec*100);$('.track time').textContent=Math.floor(sec/60)+':'+String(Math.floor(sec%60)).padStart(2,'0')+' / 1:11';
+ const sec=seconds(t);bar.value=Math.round(sec*100);$('.track time').textContent=Math.floor(sec/60)+':'+String(Math.floor(sec%60)).padStart(2,'0')+' / 0:58';
  const [until,name,detail,color]=[
  [7,'Bacterial cell','A journey from RNA to proteins','#86dfd3'],
- [11.4,'Translation','7NBU · 70S cutaway · teal tRNA, violet mRNA','#a2c6ec'],
- [15.05,'MenT3 · 3′ extension','8P7D + 6Y5U · modeled encounter','#63edce'],
- [16.4,'MenA3–MenT3 · TA system','Antitoxin and phosphorylation shown schematically','#9ee6e3'],
+ [11.4,'Translation','7NBU · 70S cutaway','#a2c6ec'],
+ [16.4,'MenT3 · 3′ extension','8P7D + 6Y5U · modeled encounter','#63edce'],
  [21.4,'SagAbiEii · model','1WZ2 + 9HLO · modeled encounter','#63edce'],
  [23.36,'HigB1 approaches','Illustrative path to the A site','#c3acff'],
  [23.8,'HigB1 at the A site','7NBU · K95A pose','#c3acff'],
- [27.5,'mRNA cleavage','7NBU · X · C31 ↓ A32','#d5a5ff'],
+ [27.5,'mRNA cleavage','7NBU · X · C31 ↓ A32','#ff927d'],
  [29,'RelE1 · mapped site','7NBU · A · C1533 ↓ A1534','#ffe49e'],[30.65,'RelE1 · fragment release','7NBU · A · C1533 ↓ A1534','#ffe49e'],[31.14,'Independent reaction','Intact 16S rRNA','#dcdcff'],[31.87,'RelS · mapped site','7NBU · A · C1536 ↓ U1537','#86ffeb'],[34,'RelS · fragment release','7NBU · A · C1536 ↓ U1537','#86ffeb'],
  [37,'Translation machinery','Independent mechanisms · schematic','#a2c6ec'],
- [43,'Protein synthesis','Amber ribbon · nascent peptide','#ffbf62'],
+ [43,'Protein synthesis','Rose ribbon · nascent peptide','#ff87aa'],
  [52,'Membrane proteostasis','Conceptual model · not to scale','#89ded8'],
  [59,'Cellular adaptation','From molecules back to the cell','#86dfd3']
  ].find(row=>t<row[0]);
  const plate=$('.plate'),intro=$('.intro');
- const ta=t>=15.05&&t<16.4,model=$('#taModel');
- model.style.display=ta?'block':'none';
- if(ta){
- const u=sec-22.05,arrival=taRamp(u/1.5),p=taRamp((u-2.38)/1.31);
- model.style.opacity=Math.min(taRamp(u/.45),taRamp((16.4-t)/.8));
- $('#anti').style.opacity=arrival;
- $('#anti').setAttribute('transform','translate('+(-45*(1-arrival)**2)+' 0)');
- $('#selfP').style.strokeDashoffset=1-taRamp((u-1.5)/1.05);
- $('#pTip').style.opacity=taRamp((u-2.45)/.15);
- $('#phos').style.opacity=p;
- }
- const locus=t>=5&&t<6.5; const n=locus?6:t<11.4?0:ta?5:t<16.4?1:t<21.4?2:t<27.5?3:t<34?4:0;
+ const n=t<11.4?0:t<16.4?1:t<21.4?2:t<27.5?3:t<34?4:0;
  const stage=n===1?Math.max(0,Math.min(3,Math.floor((t-13.38)/.69)+1)):n===3?+(t>=23.8):n===4?+(t>=30.85):0;
  if(plate.dataset.state!==n+'-'+stage){
  plate.dataset.state=n+'-'+stage;plate.hidden=!n;intro.hidden=!!n;
@@ -2285,13 +2158,11 @@ function render(){
  ['MenT3 extends<br>serine tRNA','5′ … CCA<strong>'+('C'.repeat(stage))+'</strong> 3′','MenT3 adds cytidines to the acceptor end of uncharged tRNA<sup>Ser</sup>. The extended end blocks normal aminoacylation.','Nature Communications · 2024','10.1038/s41467-024-53931-w'],
  ['A branch at the<br>anticodon loop','<strong>Internal site</strong>　·　3′ CCA intact','The SagAbiEii model places a branch on the anticodon loop of a leucine tRNA, leaving its acceptor end unchanged.','Preliminary model · schematic only'],
  ['HigB1 and mRNA','5′ … C C <strong>'+(stage?'↓':'·')+'</strong> A … 3′','The 7NBU structure captures HigB1 K95A at the ribosomal A site. Fragment separation illustrates wild-type cleavage after the second C.','Mansour et al. · 2022','10.1038/s41467-022-30373-w'],
- ['Two sites on<br>16S rRNA',stage?'<em>RelS · C1520 ↓ U1521</em>':'<strong>RelE1 · C1517 ↓ A1518</strong>','Sites from <i>M. tuberculosis</i> are mapped onto the aligned <i>E. coli</i> 16S tail. Gold highlights the released 3′ fragment. Each cut starts from intact RNA.','RelE1 · 2025','10.1093/nar/gkaf1070'],
- ['How MenA3<br>restrains MenT3','Toxin–antitoxin · schematic','The antitoxin MenA3 triggers the toxin MenT3 to phosphorylate itself. This reduces further tRNA extension.','Nature Communications · 2024','10.1038/s41467-024-51934-1'],
- ['The <i>menAT3</i><br>operon','<i>M. tuberculosis</i> H37Rv','Two neighboring genes on the chromosome encode the antitoxin MenA3 and the toxin MenT3. They share a single transcript.','Nature Communications · 2024 · Fig. 1a','10.1038/s41467-024-51934-1']][n];
+ ['Two sites on<br>16S rRNA',stage?'<em>RelS · C1520 ↓ U1521</em>':'<strong>RelE1 · C1517 ↓ A1518</strong>','Sites from <i>M. tuberculosis</i> are mapped onto the aligned <i>E. coli</i> 16S tail. Gold highlights the released 3′ fragment. Each cut starts from intact RNA.','RelE1 · 2025','10.1093/nar/gkaf1070']][n];
  if(info){const [title,line,body,ref,doi]=info;
  plate.innerHTML='<h2>'+title+'</h2><div class="readout">'+line+'</div><p>'+body+'</p><footer>'+(doi?'<a target="_blank" rel="noreferrer" href="https://doi.org/'+doi+'">'+ref+' ↗</a>':ref)+(n===4?'　<a target="_blank" rel="noreferrer" href="https://doi.org/10.1093/nar/gkag571">RelS · 2026 ↗</a>':'')+'</footer>'}
  }
- const label=$('.scene > small');label.hidden=ta||locus;
+ const label=$('.scene > small');
  if(label.dataset.name!==name){label.dataset.name=name;label.style.color=color;label.innerHTML='<b>'+name+'</b>'+detail}
 }
 new ResizeObserver(()=>resize()).observe(canvas);
@@ -2304,7 +2175,7 @@ motion.onchange=()=>{paused=motion.matches;controls()};
 new IntersectionObserver(([e])=>visible=e.isIntersecting).observe(canvas);
 function frame(now){
  if(!visible||paused||drag||document.hidden)last=now;
- else if(now-last>32){t=sceneTime((seconds(t)+Math.min(.5,(now-last)/1000))%71);last=now;render()}
+ else if(now-last>32){t=sceneTime((seconds(t)+Math.min(.5,(now-last)/1000))%58);last=now;render()}
  requestAnimationFrame(frame)
 }
 canvas.onwebglcontextlost=e=>e.preventDefault();canvas.onwebglcontextrestored=()=>{init();render()};
