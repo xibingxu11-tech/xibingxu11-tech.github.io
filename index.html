@@ -2167,6 +2167,18 @@ function operonFrame(u){
  c.globalAlpha=ease(5.96,.4);label('3′',547,403,21,gold);label('One mRNA · two coding regions',300,447,22,'#ffb79f');
  c.globalAlpha=1;
 }
+const sphereCache=new Map();
+function sphereSprite(rgb){
+ const key=rgb.join(',');
+ if(sphereCache.has(key))return sphereCache.get(key);
+ const tile=document.createElement('canvas');tile.width=tile.height=48;
+ const c=tile.getContext('2d'),grad=c.createRadialGradient(17,15,0,24,24,24);
+ for(const [at,v,light] of [[0,1.04,46],[.18,1,7],[.52,.83,0],[.9,.38,0],[1,.52,3]]){
+  grad.addColorStop(at,'rgb('+rgb.map(x=>Math.min(255,Math.round(v*x+light))).join(',')+')')
+ }
+ c.fillStyle=grad;c.beginPath();c.arc(24,24,24,0,tau);c.fill();
+ sphereCache.set(key,tile);return tile
+}
 function render(){
  atomicView(t);
  let [x,y,d,a,b,z]=camera(t),w=canvas.width,h=canvas.height,phase=t*tau/58;
@@ -2190,9 +2202,12 @@ function render(){
  if(d>10){gl.depthMask(false);gl.blendFuncSeparate(gl.SRC_ALPHA,gl.ONE,gl.ONE,gl.ONE_MINUS_SRC_ALPHA);gl.drawArrays(gl.POINTS,solid,vertices.length/8-meshCount-solid);gl.depthMask(true);gl.blendFuncSeparate(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA,gl.ONE,gl.ONE_MINUS_SRC_ALPHA)}
  }else{
  const g=canvas.getContext('2d');g.clearRect(0,0,w,h);g.save();g.translate(w/2,h/2);g.rotate(-z);
- for(let i=0;i<vertices.length;i+=24){
+ const balls=[],cutaway=Math.max(0,Math.min(1,(t-8.12)/1.2,(35-t)/2));
+ for(let i=0;i<vertices.length;i+=vertices[i+7]>=40||vertices[i+7]>=10&&vertices[i+7]<=17?8:24){
  let u=vertices[i]-x,v=vertices[i+1]-y,q=vertices[i+2],k=vertices[i+7],depth=d-q*cos(a)-u*sin(a);
  const smooth=(a,b)=>{let r=Math.min(1,Math.max(0,(t-a)/(b-a)));return r*r*(3-2*r)};
+ if((k===0||k===7)&&d<6||k===6&&d>21||k===2&&t>11&&t<34)continue;
+ if((k===40||k===41)&&q>1.3-1.42*cutaway||k===42&&t>21.8&&t<34)continue;
  if(k===43){if(t<21.3||t>26.9)continue;let travel=1-smooth(21.7,23.36);u+=1.26*travel;v+=.55*travel+.17*sin(PI*travel);q+=.17*travel}
  if([12,16,17].includes(k)){
  if(t>30.68&&t<30.97||t>33.85&&t<34.35)continue;
@@ -2208,9 +2223,19 @@ function render(){
  if(t>22&&t<34&&((k>=40&&k!==43&&q>-.06)||k<10))continue;
  if(t>27&&t<34&&[43,10,11].includes(k))continue;
  const U=u*cos(a)-q*sin(a),W=q*cos(a)+u*sin(a),V=v*cos(b)-W*sin(b);depth=d-W*cos(b)-v*sin(b);if(depth<.1)continue;let f=Math.min(w*.94,h*1.23)/depth,r=vertices[i+3]*f;
+ if(Math.abs(U*f)>w*.72+r||Math.abs(V*f)>h*.85+r)continue;
+ if(k>=40||k>=10&&k<=17||k===2){
+   const sub=k===40||k===41,blue=sin(vertices[i]*15+vertices[i+1]*6)+cos(13*q-8*vertices[i+1])+sin(11*vertices[i+1]-4*q)>(k===41?1.05:-.5);
+   const rgb=sub?(blue?[85,145,176]:[133,141,154]):k===42?[10,210,193]:k===43?[242,106,119]:[4,5,6].map(j=>Math.floor(vertices[i+j]*255));
+   const alpha=sub&&t>21.8&&t<34?.16:k===12&&t>21&&t<27?.18:1;
+   balls.push([depth-((k===10||k===11)&&t>21.7||k===12&&t>27&&t<34?5:0),U*f,-V*f,r*(sub?.72:1),sphereSprite(rgb),alpha]);continue
+ }
  g.fillStyle='rgba('+[4,5,6].map(j=>Math.floor(vertices[i+j]*240)).join(',')+','+(k===1?.22:.78)+')';
  g.beginPath();g.arc(U*f,-V*f,r,0,tau);g.fill()
- }g.restore()
+ }
+ balls.sort((a,b)=>b[0]-a[0]);
+ for(const [,X,Y,R,img,alpha] of balls){g.globalAlpha=alpha;g.drawImage(img,X-R,Y-R,2*R,2*R)}
+ g.restore()
  }
  // Project each bond midpoint with the same camera as the coordinate cloud.
  const marker=$('.bond'),key=t<27?'cut31':t<30.85?'cut1533':'cut1536';
